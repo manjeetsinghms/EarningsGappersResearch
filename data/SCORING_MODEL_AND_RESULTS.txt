@@ -1,0 +1,362 @@
+================================================================================
+EARNINGS QUALITY SCORING MODEL — DOCUMENTATION & RESULTS
+================================================================================
+
+1. WHAT THE MODEL DOES
+--------------------------------------------------------------------------------
+
+The Earnings Quality (EQ) Score is a 0-100 composite metric that measures how
+strong a company's most recent quarterly earnings report is across multiple
+dimensions. It is computed at each earnings date using ONLY data available at
+that point in time (no look-ahead bias).
+
+The score answers: "At the moment this quarter's results were filed, how many
+characteristics of high-quality earnings were present?"
+
+A score of 100 means every measured dimension of earnings quality is firing.
+A score of 0 means none are.
+
+
+2. THE 12 COMPONENTS
+--------------------------------------------------------------------------------
+
+The score is built from 12 binary/continuous signals grouped into 6 categories.
+
+GROUP 1: ROLLING AVERAGE BEAT (15% weight)
+  #1  EPS vs 8-Quarter Rolling Avg
+      Is the current quarter's diluted EPS above the trailing 8-quarter average?
+      Score: 1 if yes, 0 if no.
+
+  #2  Revenue vs 8-Quarter Rolling Avg
+      Is the current quarter's revenue above the trailing 8-quarter average?
+      Score: 1 if yes, 0 if no.
+
+      Why 8 quarters: A 2-year rolling average smooths out seasonality and
+      one-off fluctuations. Beating it means the company is on an upward
+      trajectory, not just having a normal quarter.
+
+GROUP 2: YoY GROWTH DIRECTION (15% weight)
+  #3  EPS YoY% Positive
+      Is EPS higher than the same quarter one year ago?
+      Score: 1 if yes, 0 if no.
+      Guard: Skipped when the prior-year denominator is near zero (avoids
+      misleading percentages when EPS crosses from loss to profit).
+
+  #4  Revenue YoY% Positive
+      Is revenue higher than the same quarter one year ago?
+      Score: 1 if yes, 0 if no.
+
+      Why this matters: Year-over-year comparison removes seasonality. A
+      company that grows every quarter vs the year-ago period is demonstrating
+      sustained fundamental improvement.
+
+GROUP 3: GROWTH ACCELERATION (20% weight — highest)
+  #5  EPS YoY% Accelerating (2 quarters)
+      Are the last 3 consecutive YoY% readings strictly increasing?
+      Example: Q-2 had 10% YoY, Q-1 had 15%, Q0 had 22% -> accelerating.
+      Score: 1 if yes, 0 if no.
+
+  #6  Revenue YoY% Accelerating (2 quarters)
+      Same test applied to revenue.
+
+      Why highest weight: Acceleration is the single most important signal for
+      identifying companies entering a new growth phase. It distinguishes
+      "getting better" from merely "still growing." A company growing revenue
+      10% -> 15% -> 22% is fundamentally different from one growing 22% -> 20%
+      -> 18%, even though the latter has higher absolute numbers.
+
+GROUP 4: MARGIN TRENDS (20% weight — tied highest)
+  #7  Gross Margin Positive & Increasing (2 quarters)
+      Is gross margin > 0% AND has it increased for 2 consecutive quarters?
+      (GM_Q > GM_Q-1 > GM_Q-2)
+      Score: 1 if both conditions met, 0 otherwise.
+
+  #8  Operating Margin Increasing (2 quarters)
+      Is operating margin trending higher for 2 consecutive quarters?
+      (OM_Q > OM_Q-1 > OM_Q-2)
+      Note: OM does NOT need to be positive. A company improving from -20% to
+      -15% to -10% scores 1 here. The direction matters, not the level.
+
+      Why tied highest weight: Margin expansion is the difference between
+      revenue growth and PROFITABLE revenue growth. A company that grows
+      revenue 50% but sees margins collapse is not delivering quality earnings.
+      Conversely, margin improvement is often the precursor to EPS acceleration.
+
+GROUP 5: STANDARDIZED GROWTH (15% weight)
+  #9  Standardized EPS Growth (z-score)
+      z = (EPS_current - EPS_same_quarter_last_year) / std(trailing 8Q EPS)
+      Clipped to [-3, +3], then mapped to [0, 1] via (z + 3) / 6.
+
+  #10 Standardized Revenue Growth (z-score)
+      Same formula applied to revenue.
+
+      What this captures: How exceptional is this quarter's growth relative to
+      the company's own recent volatility? A $0.10 EPS increase means nothing
+      for a stock that routinely swings $0.50; it means everything for one that
+      normally moves $0.02. The z-score normalizes growth by the company's own
+      scale, making scores comparable across very different businesses.
+
+GROUP 6: SURPRISE TREND (15% weight)
+  #11 EPS Surprise Trend
+      Computes "surprise" = (actual EPS - trailing 8Q avg) / |8Q avg| for each
+      of the last 3 quarters, then checks the trajectory:
+        - Widening beat (monotonically improving):     1.00
+        - Improving (beats at least the prior reading): 0.75
+        - Still beating but flat:                       0.50
+        - Negative but improving:                       0.35
+        - Narrowing / consistently missing:             0.00
+
+  #12 Revenue Surprise Trend
+      Same logic applied to revenue.
+
+      What this replaces: Originally this slot held "guidance raised/lowered"
+      but historical company guidance data isn't freely available. The surprise
+      trend is a fully computable proxy that answers a similar question: "Are
+      results increasingly exceeding expectations?" When a company beats its
+      rolling average by a wider margin each quarter, that's the functional
+      equivalent of beating rising expectations.
+
+
+3. SCORE CONSTRUCTION
+--------------------------------------------------------------------------------
+
+Step 1: Each component produces a score between 0 and 1.
+        - Binary components (#1-#8): already 0 or 1
+        - Z-scores (#9-#10): mapped from [-3,+3] to [0,1]
+        - Surprise trend (#11-#12): continuous 0.00 to 1.00
+
+Step 2: Components are averaged within their group (2 per group).
+
+Step 3: Groups are weighted and summed:
+
+        Score = ( 0.15 * Rolling_Avg_Beat
+                + 0.15 * YoY_Growth_Direction
+                + 0.20 * Growth_Acceleration
+                + 0.20 * Margin_Trends
+                + 0.15 * Standardized_Growth
+                + 0.15 * Surprise_Trend ) * 100
+
+Step 4: Result is clamped to [0, 100] and assigned a letter grade:
+
+        A: 75-100   (strong quality — most dimensions firing)
+        B: 60-74    (good quality — majority of dimensions positive)
+        C: 45-59    (mixed — some positive, some not)
+        D: 30-44    (weak — few dimensions positive)
+        F:  0-29    (poor — most dimensions negative)
+
+
+4. POINT-IN-TIME CONSTRAINT
+--------------------------------------------------------------------------------
+
+At each quarter index i, the algorithm creates a slice of data from the
+beginning of history up to and including quarter i. No data from quarter i+1
+or beyond is visible. This means:
+
+  - The 8-quarter rolling average uses only the 8 quarters BEFORE the current
+  - YoY comparisons use only previously-filed quarter data
+  - Z-score standard deviations are computed from trailing data only
+  - Surprise trends look backward, never forward
+
+This makes the historical score series valid for backtesting: the score you
+see at each date is exactly what you would have computed in real time.
+
+
+5. DATA SOURCES
+--------------------------------------------------------------------------------
+
+Financial data:  SEC EDGAR XBRL API (companyfacts endpoint)
+                 - EPS: EarningsPerShareDiluted (fallback: Basic, then
+                   NetIncomeLoss / SharesOutstanding)
+                 - Revenue: Revenues (with 4 fallback concept names)
+                 - Gross Profit: GrossProfit
+                 - Operating Income: OperatingIncomeLoss
+                 - Q4 derived as FY total minus Q1+Q2+Q3 when needed
+
+Price data:      yfinance (weekly adjusted close for charts)
+
+All financial data is authoritative (direct from SEC filings). No third-party
+estimates or adjustments are used in the scoring.
+
+
+6. RESULTS: NVDA (NVIDIA)
+--------------------------------------------------------------------------------
+
+Period:     Q1 FY2016 to Q2 FY2026 (42 quarters, ~10.5 years)
+Average:    60.4 | Median: 62.3 | Std Dev: 24.1
+Latest:     89.6 (A)
+Best:       96.7 (A)  Q2 FY2018 — peak of first AI/gaming cycle
+Worst:       2.5 (F)  Q2 FY2019 — crypto crash, revenue cratering
+
+Grade distribution: A=14, B=9, C=11, D=2, F=6
+
+Key patterns:
+  - 2016-2018: Score rose from D/F to sustained A as gaming/datacenter revenue
+    accelerated. All 6 component groups were contributing.
+  - 2019: Score collapsed to near-zero as crypto mining demand evaporated.
+    Revenue YoY went deeply negative, margins compressed, acceleration = 0.
+  - 2020-2022: Gradual recovery to B/A range on datacenter growth.
+  - 2023 Q1-Q3: Stuck in C-range (~48-50) despite massive YoY growth because
+    margins were NOT yet improving quarter-over-quarter and acceleration
+    wasn't consistent across both EPS and revenue simultaneously.
+  - 2025-2026: Jumped to A-range (83-96) as all factors aligned: beating 8Q
+    averages, positive and ACCELERATING YoY, margins improving, z-scores high,
+    and surprise trend widening.
+
+Insight: The score correctly identified the 2018 peak AND correctly flagged
+the 2019 collapse. It also showed the 2023 "C-trap" — massive absolute growth
+that hadn't yet translated into consistent margin improvement.
+
+
+7. RESULTS: PLTR (PALANTIR)
+--------------------------------------------------------------------------------
+
+Period:     Q4 FY2021 to Q1 FY2026 (18 quarters, ~4.5 years)
+Average:    72.0 | Median: 72.1 | Std Dev: 18.0
+Latest:     89.8 (A)
+Best:      100.0 (A)  Q3 FY2025 — perfect score, every component maxed
+Worst:      41.0 (D)  Q3 FY2022 — post-IPO deceleration
+
+Grade distribution: A=7, B=6, C=4, D=1, F=0
+
+Key patterns:
+  - 2022: Mid-range C/D scores during the post-IPO deceleration period.
+    Revenue was growing but margins were inconsistent and EPS was volatile.
+  - 2023-early 2024: B-range (60-75) as profitability emerged.
+  - Q4 FY2024 dip to 42.9: EPS went negative YoY (-25%) in one quarter,
+    triggering failures in YoY growth, acceleration, and margin components.
+  - Q2-Q4 FY2025: Hit 99-100 as ALL 12 components fired simultaneously.
+    EPS grew 100-700% YoY, revenue accelerated from 27% to 70%, margins
+    improved every quarter, z-scores hit the +3 ceiling, and surprise trend
+    was fully widening. This is the "everything working" scenario.
+
+Insight: PLTR shows how the score transitions from "emerging quality" (B-range)
+to "peak quality" (100) as a company goes from early profitability to sustained
+acceleration. The Q4'24 dip was a genuine one-quarter quality lapse that the
+model correctly flagged — the stock didn't crash because the market looked
+forward, but the score only uses filed data.
+
+
+8. RESULTS: MSFT (MICROSOFT)
+--------------------------------------------------------------------------------
+
+Period:     Q2 FY2016 to Q1 FY2026 (42 quarters, ~10.5 years)
+Average:    54.2 | Median: 52.0 | Std Dev: 19.5
+Latest:     50.6 (C)
+Best:       96.9 (A)  Q3 FY2023 — Azure acceleration peak
+Worst:      14.5 (F)  Q1 FY2016 — revenue decline period
+
+Grade distribution: A=6, B=8, C=18, D=5, F=5
+
+Key patterns:
+  - 2016: F/D scores during the PC decline / Nokia writeoff era. Revenue was
+    contracting, margins flat, no acceleration.
+  - 2017-2019: Climbed to B/A range as cloud transition took hold. Revenue
+    acceleration + margin improvement drove scores higher.
+  - 2020-2022: Oscillated between C and A. Large-cap companies like MSFT
+    struggle to sustain acceleration because of base effects — 15% growth on
+    a $50B revenue base is hard to improve upon sequentially.
+  - 2023: Hit 96.9 when Azure growth re-accelerated and EPS growth
+    was consistent. This was the AI-driven acceleration quarter.
+  - 2024-2026: Settled back to C-range (45-55). Revenue still growing
+    double-digits, still beating rolling averages, but NOT accelerating and
+    margins NOT consistently improving. This is the "steady compounder" pattern
+    that scores well on absolute metrics but poorly on acceleration/trend.
+
+Insight: MSFT's median of 52 (C) is characteristic of mature mega-caps.
+They reliably beat rolling averages and grow YoY, but rarely sustain the
+acceleration and margin improvement needed for A-grades. The model
+correctly distinguishes "good steady business" from "exceptional earnings
+momentum."
+
+
+9. RESULTS: JBLU (JETBLUE)
+--------------------------------------------------------------------------------
+
+Period:     Q2 FY2016 to Q1 FY2026 (42 quarters, ~10.5 years)
+Average:    34.9 | Median: 32.2 | Std Dev: 18.5
+Latest:     31.5 (D)
+Best:       86.4 (A)  Q2 FY2021 — COVID recovery bounce
+Worst:       0.0 (F)  Q2 FY2020 — COVID shutdown
+
+Grade distribution: A=1, B=3, C=9, D=12, F=17
+
+Key patterns:
+  - 2016-2019: Oscillated D/F with occasional C. Airlines are structurally
+    difficult for this model: thin margins, high cyclicality, EPS that swings
+    between positive and negative. Acceleration is rare and fleeting.
+  - Q2 FY2020: Score hit 0.0 — the only perfect-zero in the dataset. Revenue
+    collapsed ~90% YoY, EPS deeply negative, every single component = 0.
+  - Q2 FY2021: Score spiked to 86.4 (the only A-grade) during the COVID
+    recovery. YoY comparisons to 2020's collapsed base produced enormous
+    growth rates. This is a base-effect artifact — the model scored what
+    it measured, but the growth was recovery, not organic momentum.
+  - 2022-2026: Back to D/F pattern. Revenue declining YoY (-1% to -7%),
+    EPS volatile and often negative, no margin improvement, z-scores negative.
+
+Insight: JBLU validates the model's ability to distinguish structural quality
+from cyclicality. An average of 34.9 with 69% of quarters grading D or F
+is a clear "avoid" signal for growth-oriented analysis. The single A-grade
+was a base-effect anomaly that correctly shows in the data but shouldn't be
+interpreted as genuine earnings quality.
+
+
+10. CROSS-TICKER COMPARISON
+--------------------------------------------------------------------------------
+
+                    NVDA     PLTR     MSFT     JBLU
+                    ------   ------   ------   ------
+  Average Score     60.4     72.0     54.2     34.9
+  Median Score      62.3     72.1     52.0     32.2
+  Std Deviation     24.1     18.0     19.5     18.5
+  % Quarters A/B    55%      72%      33%      10%
+  % Quarters D/F    19%       6%      24%      69%
+  Latest Score      89.6     89.8     50.6     31.5
+  Latest Grade      A        A        C        D
+
+The ranking PLTR > NVDA > MSFT > JBLU aligns with market expectations for
+recent earnings quality. PLTR and NVDA are in the AI-driven acceleration
+phase; MSFT is a steady compounder; JBLU is a struggling airline.
+
+
+11. KNOWN LIMITATIONS
+--------------------------------------------------------------------------------
+
+  1. No forward guidance: The model uses surprise trend as a proxy, but true
+     company guidance (raised/lowered outlook) would be more informative.
+     Placeholder for future data integration.
+
+  2. Binary margin components: GM and OM must improve for 2 CONSECUTIVE
+     quarters to score. A company with GM that went 40% -> 38% -> 42% scores
+     0 even though 42% is excellent. The model measures trend, not level.
+
+  3. Base effect vulnerability: YoY comparisons after extreme periods (COVID,
+     crypto crash) produce misleading growth rates. JBLU's 2021 A-grade is
+     a clear example. The z-score components partially mitigate this.
+
+  4. No sector adjustment: 15% revenue growth is exceptional for a megacap but
+     ordinary for a SaaS startup. The model doesn't normalize for sector or
+     market cap. Cross-sector comparisons should be made with caution.
+
+  5. 8-quarter minimum: The first scoreable quarter requires 8 prior quarters
+     of data. Recently-IPO'd companies (like PLTR) have shorter scored
+     histories.
+
+  6. Quarterly granularity: The score updates once per filing. Intra-quarter
+     price movements are not captured. The model is designed for quarterly
+     rebalancing, not daily trading.
+
+
+12. FILE REFERENCE
+--------------------------------------------------------------------------------
+
+  earnings_scorer.py              Main scoring engine (single file)
+  score_ticker.bat                Interactive batch runner
+  output/
+    {TICKER}_earnings_scores.json Full quarterly results with all components
+    earnings_scores_summary.csv   All tickers in one CSV
+    earnings_scores_vs_price.png  Overview chart (all tickers)
+    {TICKER}_score_vs_price.png   Per-ticker deep-dive (3-panel chart)
+  requirements.md                 Original specification document
+  SCORING_MODEL_AND_RESULTS.txt   This file
+
+================================================================================

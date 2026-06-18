@@ -1,0 +1,1640 @@
+[
+  {
+    "ticker": "orcl",
+    "earnings_date": "2015-11-30",
+    "fiscal_quarter": "Q4 FY2015",
+    "score": 24.4,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.463,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.425,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.51,
+      "eps_yoy_pct": -8.9,
+      "revenue": null,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": -0.45,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2016-02-29",
+    "fiscal_quarter": "Q1 FY2016",
+    "score": 14.3,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.456,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.412,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.5,
+      "eps_yoy_pct": -10.7,
+      "revenue": null,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": -0.53,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2016-05-31",
+    "fiscal_quarter": "Q2 FY2016",
+    "score": 32.4,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.536,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.572,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.66,
+      "eps_yoy_pct": 8.2,
+      "revenue": null,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": 0.43,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2016-08-31",
+    "fiscal_quarter": "Q3 FY2016",
+    "score": 19.2,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.531,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.562,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.43,
+      "eps_yoy_pct": 7.5,
+      "revenue": null,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": 0.37,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2016-11-30",
+    "fiscal_quarter": "Q4 FY2016",
+    "score": 16.4,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.471,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.443,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.48,
+      "eps_yoy_pct": -5.9,
+      "revenue": null,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": -0.34,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2017-02-28",
+    "fiscal_quarter": "Q1 FY2017",
+    "score": 34.2,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.528,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.557,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.53,
+      "eps_yoy_pct": 6.0,
+      "revenue": null,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": 0.34,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2017-05-31",
+    "fiscal_quarter": "Q2 FY2017",
+    "score": 45.8,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.635,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.77,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.8,
+      "eps_yoy_pct": 21.2,
+      "revenue": null,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": 1.62,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2017-08-31",
+    "fiscal_quarter": "Q3 FY2017",
+    "score": 19.4,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.545,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.589,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.5,
+      "eps_yoy_pct": 16.3,
+      "revenue": 9104000000.0,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": 0.53,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2017-11-30",
+    "fiscal_quarter": "Q4 FY2017",
+    "score": 24.8,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.528,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.556,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.52,
+      "eps_yoy_pct": 8.3,
+      "revenue": 9589000000.0,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": null,
+      "operating_margin_pct": null,
+      "z_eps": 0.33,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2018-02-28",
+    "fiscal_quarter": "Q1 FY2018",
+    "score": 27.5,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.25,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.0,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.98,
+      "eps_yoy_pct": -284.9,
+      "revenue": 9676000000.0,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": 61.7,
+      "operating_margin_pct": 34.3,
+      "z_eps": -3.0,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2018-05-31",
+    "fiscal_quarter": "Q2 FY2018",
+    "score": 51.9,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.501,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.503,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.81,
+      "eps_yoy_pct": 1.2,
+      "revenue": 11014000000.0,
+      "rev_yoy_pct": null,
+      "gross_margin_pct": 64.2,
+      "operating_margin_pct": 37.8,
+      "z_eps": 0.02,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2018-08-31",
+    "fiscal_quarter": "Q3 FY2018",
+    "score": 49.5,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.51,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.52,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.57,
+      "eps_yoy_pct": 14.0,
+      "revenue": 9193000000.0,
+      "rev_yoy_pct": 1.0,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 30.2,
+      "z_eps": 0.12,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2018-11-30",
+    "fiscal_quarter": "Q4 FY2018",
+    "score": 42.1,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.513,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.526,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.61,
+      "eps_yoy_pct": 17.3,
+      "revenue": 9562000000.0,
+      "rev_yoy_pct": -0.3,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 32.4,
+      "z_eps": 0.16,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2019-02-28",
+    "fiscal_quarter": "Q1 FY2019",
+    "score": 57.5,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.75,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 1.0,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.76,
+      "eps_yoy_pct": 177.6,
+      "revenue": 9614000000.0,
+      "rev_yoy_pct": -0.6,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 35.4,
+      "z_eps": 3.0,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2019-05-31",
+    "fiscal_quarter": "Q2 FY2019",
+    "score": 51.7,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.531,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.562,
+      "z_rev_growth": 0.5,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 1.03,
+      "eps_yoy_pct": 27.2,
+      "revenue": 11137000000.0,
+      "rev_yoy_pct": 1.1,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 38.2,
+      "z_eps": 0.37,
+      "z_rev": null
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2019-08-31",
+    "fiscal_quarter": "Q3 FY2019",
+    "score": 37.7,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.511,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.516,
+      "z_rev_growth": 0.505,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.63,
+      "eps_yoy_pct": 10.5,
+      "revenue": 9218000000.0,
+      "rev_yoy_pct": 0.3,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 31.2,
+      "z_eps": 0.1,
+      "z_rev": 0.03
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2019-11-30",
+    "fiscal_quarter": "Q4 FY2019",
+    "score": 39.6,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.516,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.522,
+      "z_rev_growth": 0.511,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.69,
+      "eps_yoy_pct": 13.1,
+      "revenue": 9614000000.0,
+      "rev_yoy_pct": 0.5,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 33.1,
+      "z_eps": 0.13,
+      "z_rev": 0.07
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2020-02-29",
+    "fiscal_quarter": "Q1 FY2020",
+    "score": 65.4,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.524,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.508,
+      "z_rev_growth": 0.54,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.79,
+      "eps_yoy_pct": 3.9,
+      "revenue": 9796000000.0,
+      "rev_yoy_pct": 1.9,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 36.0,
+      "z_eps": 0.05,
+      "z_rev": 0.24
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2020-05-31",
+    "fiscal_quarter": "Q2 FY2020",
+    "score": 42.1,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.389,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.432,
+      "z_rev_growth": 0.347,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.97,
+      "eps_yoy_pct": -5.8,
+      "revenue": 10440000000.0,
+      "rev_yoy_pct": -6.3,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 41.3,
+      "z_eps": -0.41,
+      "z_rev": -0.92
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2020-08-31",
+    "fiscal_quarter": "Q3 FY2020",
+    "score": 23.5,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.563,
+      "surprise_trend": 0.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.589,
+      "z_rev_growth": 0.538,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.0
+    },
+    "raw_values": {
+      "eps": 0.72,
+      "eps_yoy_pct": 14.3,
+      "revenue": 9367000000.0,
+      "rev_yoy_pct": 1.6,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 34.3,
+      "z_eps": 0.53,
+      "z_rev": 0.23
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2020-11-30",
+    "fiscal_quarter": "Q4 FY2020",
+    "score": 62.5,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.585,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.621,
+      "z_rev_growth": 0.549,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.8,
+      "eps_yoy_pct": 15.9,
+      "revenue": 9800000000.0,
+      "rev_yoy_pct": 1.9,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 36.6,
+      "z_eps": 0.72,
+      "z_rev": 0.29
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2021-02-28",
+    "fiscal_quarter": "Q1 FY2021",
+    "score": 86.8,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.788,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 1.0,
+      "z_rev_growth": 0.577,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.68,
+      "eps_yoy_pct": 112.7,
+      "revenue": 10085000000.0,
+      "rev_yoy_pct": 3.0,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 38.5,
+      "z_eps": 3.0,
+      "z_rev": 0.46
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2021-05-31",
+    "fiscal_quarter": "Q2 FY2021",
+    "score": 73.6,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.699,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.687,
+      "z_rev_growth": 0.711,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.35,
+      "eps_yoy_pct": 39.2,
+      "revenue": 11227000000.0,
+      "rev_yoy_pct": 7.5,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 40.4,
+      "z_eps": 1.12,
+      "z_rev": 1.27
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2021-08-31",
+    "fiscal_quarter": "Q3 FY2021",
+    "score": 23.7,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.578,
+      "surprise_trend": 0.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.563,
+      "z_rev_growth": 0.593,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.0
+    },
+    "raw_values": {
+      "eps": 0.86,
+      "eps_yoy_pct": 19.4,
+      "revenue": 9728000000.0,
+      "rev_yoy_pct": 3.9,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 35.2,
+      "z_eps": 0.38,
+      "z_rev": 0.56
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2021-11-30",
+    "fiscal_quarter": "Q4 FY2021",
+    "score": 25.6,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.33,
+      "surprise_trend": 0.375
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.0,
+      "z_rev_growth": 0.659,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.46,
+      "eps_yoy_pct": -157.5,
+      "revenue": 10360000000.0,
+      "rev_yoy_pct": 5.7,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": -8.0,
+      "z_eps": -3.0,
+      "z_rev": 0.95
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2022-02-28",
+    "fiscal_quarter": "Q1 FY2022",
+    "score": 42.4,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.449,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.274,
+      "z_rev_growth": 0.624,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.84,
+      "eps_yoy_pct": -50.0,
+      "revenue": 10513000000.0,
+      "rev_yoy_pct": 4.2,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 36.4,
+      "z_eps": -1.35,
+      "z_rev": 0.74
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2022-05-31",
+    "fiscal_quarter": "Q2 FY2022",
+    "score": 66.0,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.564,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.452,
+      "z_rev_growth": 0.677,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.17,
+      "eps_yoy_pct": -13.3,
+      "revenue": 11839000000.0,
+      "rev_yoy_pct": 5.5,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 38.0,
+      "z_eps": -0.29,
+      "z_rev": 1.06
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2022-08-31",
+    "fiscal_quarter": "Q3 FY2022",
+    "score": 40.1,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.634,
+      "surprise_trend": 0.375
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.421,
+      "z_rev_growth": 0.848,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.56,
+      "eps_yoy_pct": -34.9,
+      "revenue": 11445000000.0,
+      "rev_yoy_pct": 17.7,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 22.9,
+      "z_eps": -0.48,
+      "z_rev": 2.09
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2022-11-30",
+    "fiscal_quarter": "Q4 FY2022",
+    "score": 56.4,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.845,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.785,
+      "z_rev_growth": 0.904,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.63,
+      "eps_yoy_pct": 237.0,
+      "revenue": 12275000000.0,
+      "rev_yoy_pct": 18.5,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 25.0,
+      "z_eps": 1.71,
+      "z_rev": 2.42
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2023-02-28",
+    "fiscal_quarter": "Q1 FY2023",
+    "score": 47.9,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.654,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.458,
+      "z_rev_growth": 0.85,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.68,
+      "eps_yoy_pct": -19.0,
+      "revenue": 12398000000.0,
+      "rev_yoy_pct": 17.9,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 26.3,
+      "z_eps": -0.25,
+      "z_rev": 2.1
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2023-05-31",
+    "fiscal_quarter": "Q2 FY2023",
+    "score": 63.3,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.679,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.509,
+      "z_rev_growth": 0.848,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 1.2,
+      "eps_yoy_pct": 2.6,
+      "revenue": 13836000000.0,
+      "rev_yoy_pct": 16.9,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 29.9,
+      "z_eps": 0.06,
+      "z_rev": 2.09
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2023-08-31",
+    "fiscal_quarter": "Q3 FY2023",
+    "score": 58.5,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.611,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.596,
+      "z_rev_growth": 0.626,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.86,
+      "eps_yoy_pct": 53.6,
+      "revenue": 12453000000.0,
+      "rev_yoy_pct": 8.8,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 26.5,
+      "z_eps": 0.58,
+      "z_rev": 0.76
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2023-11-30",
+    "fiscal_quarter": "Q4 FY2023",
+    "score": 50.1,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.591,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.584,
+      "z_rev_growth": 0.598,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.89,
+      "eps_yoy_pct": 41.3,
+      "revenue": 12941000000.0,
+      "rev_yoy_pct": 5.4,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 28.0,
+      "z_eps": 0.5,
+      "z_rev": 0.59
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2024-02-29",
+    "fiscal_quarter": "Q1 FY2024",
+    "score": 47.6,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.634,
+      "surprise_trend": 0.375
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.62,
+      "z_rev_growth": 0.648,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.85,
+      "eps_yoy_pct": 25.0,
+      "revenue": 13280000000.0,
+      "rev_yoy_pct": 7.1,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 28.2,
+      "z_eps": 0.72,
+      "z_rev": 0.89
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2024-05-31",
+    "fiscal_quarter": "Q2 FY2024",
+    "score": 51.5,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.517,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.436,
+      "z_rev_growth": 0.597,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 1.11,
+      "eps_yoy_pct": -7.5,
+      "revenue": 14287000000.0,
+      "rev_yoy_pct": 3.3,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 32.8,
+      "z_eps": -0.38,
+      "z_rev": 0.58
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2024-08-31",
+    "fiscal_quarter": "Q3 FY2024",
+    "score": 49.0,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.641,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.626,
+      "z_rev_growth": 0.655,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 1.03,
+      "eps_yoy_pct": 19.8,
+      "revenue": 13307000000.0,
+      "rev_yoy_pct": 6.9,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 30.0,
+      "z_eps": 0.76,
+      "z_rev": 0.93
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2024-11-30",
+    "fiscal_quarter": "Q4 FY2024",
+    "score": 70.1,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.717,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.676,
+      "z_rev_growth": 0.758,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 1.1,
+      "eps_yoy_pct": 23.6,
+      "revenue": 14059000000.0,
+      "rev_yoy_pct": 8.6,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 30.0,
+      "z_eps": 1.06,
+      "z_rev": 1.55
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2025-02-28",
+    "fiscal_quarter": "Q1 FY2025",
+    "score": 59.6,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.682,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.664,
+      "z_rev_growth": 0.701,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 1.02,
+      "eps_yoy_pct": 20.0,
+      "revenue": 14130000000.0,
+      "rev_yoy_pct": 6.4,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 30.8,
+      "z_eps": 0.98,
+      "z_rev": 1.2
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2025-05-31",
+    "fiscal_quarter": "Q2 FY2025",
+    "score": 62.6,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.76,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.603,
+      "z_rev_growth": 0.917,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 1.19,
+      "eps_yoy_pct": 7.2,
+      "revenue": 15903000000.0,
+      "rev_yoy_pct": 11.3,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 32.1,
+      "z_eps": 0.62,
+      "z_rev": 2.5
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2025-08-31",
+    "fiscal_quarter": "Q3 FY2025",
+    "score": 51.1,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.614,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.474,
+      "z_rev_growth": 0.754,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 1.01,
+      "eps_yoy_pct": -1.9,
+      "revenue": 14926000000.0,
+      "rev_yoy_pct": 12.2,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 28.7,
+      "z_eps": -0.16,
+      "z_rev": 1.52
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2025-11-30",
+    "fiscal_quarter": "Q4 FY2025",
+    "score": 65.1,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.921,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 1.0,
+      "z_rev_growth": 0.843,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 2.1,
+      "eps_yoy_pct": 90.9,
+      "revenue": 16058000000.0,
+      "rev_yoy_pct": 14.2,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 29.5,
+      "z_eps": 3.0,
+      "z_rev": 2.06
+    }
+  },
+  {
+    "ticker": "orcl",
+    "earnings_date": "2026-02-28",
+    "fiscal_quarter": "Q1 FY2026",
+    "score": 75.0,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.795,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.608,
+      "z_rev_growth": 0.981,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.27,
+      "eps_yoy_pct": 24.5,
+      "revenue": 17190000000.0,
+      "rev_yoy_pct": 21.7,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 31.8,
+      "z_eps": 0.65,
+      "z_rev": 2.89
+    }
+  }
+]

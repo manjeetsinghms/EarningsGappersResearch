@@ -1,0 +1,704 @@
+[
+  {
+    "ticker": "snow",
+    "earnings_date": "2022-01-31",
+    "fiscal_quarter": "Q1 FY2022",
+    "score": 60.3,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.684,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.5,
+      "z_rev_growth": 0.868,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.41,
+      "eps_yoy_pct": 59.4,
+      "revenue": 383774000.0,
+      "rev_yoy_pct": 101.5,
+      "gross_margin_pct": 65.0,
+      "operating_margin_pct": -39.6,
+      "z_eps": null,
+      "z_rev": 2.21
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2022-04-30",
+    "fiscal_quarter": "Q2 FY2022",
+    "score": 40.0,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.665,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.5,
+      "z_rev_growth": 0.83,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.53,
+      "eps_yoy_pct": 24.3,
+      "revenue": 422371000.0,
+      "rev_yoy_pct": 84.5,
+      "gross_margin_pct": 65.0,
+      "operating_margin_pct": -44.7,
+      "z_eps": null,
+      "z_rev": 1.98
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2022-07-31",
+    "fiscal_quarter": "Q3 FY2022",
+    "score": 34.5,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.676,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.5,
+      "z_rev_growth": 0.853,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.7,
+      "eps_yoy_pct": -9.4,
+      "revenue": 497248000.0,
+      "rev_yoy_pct": 82.7,
+      "gross_margin_pct": 65.2,
+      "operating_margin_pct": -41.8,
+      "z_eps": null,
+      "z_rev": 2.12
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2022-10-31",
+    "fiscal_quarter": "Q4 FY2022",
+    "score": 59.3,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.623,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.433,
+      "z_rev_growth": 0.813,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.63,
+      "eps_yoy_pct": -23.5,
+      "revenue": 557028000.0,
+      "rev_yoy_pct": 66.6,
+      "gross_margin_pct": 65.8,
+      "operating_margin_pct": -37.0,
+      "z_eps": -0.4,
+      "z_rev": 1.88
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2023-01-31",
+    "fiscal_quarter": "Q1 FY2023",
+    "score": 37.9,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.526,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.287,
+      "z_rev_growth": 0.765,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.64,
+      "eps_yoy_pct": -56.1,
+      "revenue": 589012000.0,
+      "rev_yoy_pct": 53.5,
+      "gross_margin_pct": 65.1,
+      "operating_margin_pct": -40.7,
+      "z_eps": -1.28,
+      "z_rev": 1.59
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2023-04-30",
+    "fiscal_quarter": "Q2 FY2023",
+    "score": 26.1,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.49,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.223,
+      "z_rev_growth": 0.757,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.7,
+      "eps_yoy_pct": -32.1,
+      "revenue": 623599000.0,
+      "rev_yoy_pct": 47.6,
+      "gross_margin_pct": 66.4,
+      "operating_margin_pct": -43.8,
+      "z_eps": -1.66,
+      "z_rev": 1.54
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2023-07-31",
+    "fiscal_quarter": "Q3 FY2023",
+    "score": 61.2,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.624,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.516,
+      "z_rev_growth": 0.732,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.69,
+      "eps_yoy_pct": 1.4,
+      "revenue": 674018000.0,
+      "rev_yoy_pct": 35.5,
+      "gross_margin_pct": 67.6,
+      "operating_margin_pct": -42.3,
+      "z_eps": 0.1,
+      "z_rev": 1.39
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2023-10-31",
+    "fiscal_quarter": "Q4 FY2023",
+    "score": 55.3,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.606,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.469,
+      "z_rev_growth": 0.744,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.65,
+      "eps_yoy_pct": -3.2,
+      "revenue": 734173000.0,
+      "rev_yoy_pct": 31.8,
+      "gross_margin_pct": 68.8,
+      "operating_margin_pct": -35.5,
+      "z_eps": -0.19,
+      "z_rev": 1.46
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2024-01-31",
+    "fiscal_quarter": "Q1 FY2024",
+    "score": 52.3,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.735,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.715,
+      "z_rev_growth": 0.756,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.51,
+      "eps_yoy_pct": 20.3,
+      "revenue": 774699000.0,
+      "rev_yoy_pct": 31.5,
+      "gross_margin_pct": 68.8,
+      "operating_margin_pct": -35.6,
+      "z_eps": 1.29,
+      "z_rev": 1.54
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2024-04-30",
+    "fiscal_quarter": "Q2 FY2024",
+    "score": 24.7,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.394,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.0,
+      "z_rev_growth": 0.789,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.95,
+      "eps_yoy_pct": -35.7,
+      "revenue": 828709000.0,
+      "rev_yoy_pct": 32.9,
+      "gross_margin_pct": 67.1,
+      "operating_margin_pct": -42.1,
+      "z_eps": -3.0,
+      "z_rev": 1.73
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2024-07-31",
+    "fiscal_quarter": "Q3 FY2024",
+    "score": 31.4,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.468,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.15,
+      "z_rev_growth": 0.785,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.95,
+      "eps_yoy_pct": -37.7,
+      "revenue": 868823000.0,
+      "rev_yoy_pct": 28.9,
+      "gross_margin_pct": 66.8,
+      "operating_margin_pct": -40.9,
+      "z_eps": -2.1,
+      "z_rev": 1.71
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2024-10-31",
+    "fiscal_quarter": "Q4 FY2024",
+    "score": 45.3,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.476,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.147,
+      "z_rev_growth": 0.804,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.98,
+      "eps_yoy_pct": -50.8,
+      "revenue": 942094000.0,
+      "rev_yoy_pct": 28.3,
+      "gross_margin_pct": 65.9,
+      "operating_margin_pct": -38.8,
+      "z_eps": -2.12,
+      "z_rev": 1.83
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2025-01-31",
+    "fiscal_quarter": "Q1 FY2025",
+    "score": 32.6,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.422,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.056,
+      "z_rev_growth": 0.788,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.98,
+      "eps_yoy_pct": -92.2,
+      "revenue": 986770000.0,
+      "rev_yoy_pct": 27.4,
+      "gross_margin_pct": 66.2,
+      "operating_margin_pct": -39.2,
+      "z_eps": -2.66,
+      "z_rev": 1.73
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2025-04-30",
+    "fiscal_quarter": "Q2 FY2025",
+    "score": 36.1,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.487,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.193,
+      "z_rev_growth": 0.781,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -1.29,
+      "eps_yoy_pct": -35.8,
+      "revenue": 1042074000.0,
+      "rev_yoy_pct": 25.7,
+      "gross_margin_pct": 66.5,
+      "operating_margin_pct": -42.9,
+      "z_eps": -1.84,
+      "z_rev": 1.68
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2025-07-31",
+    "fiscal_quarter": "Q3 FY2025",
+    "score": 64.3,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.7,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.541,
+      "z_rev_growth": 0.86,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.89,
+      "eps_yoy_pct": 6.3,
+      "revenue": 1144969000.0,
+      "rev_yoy_pct": 31.8,
+      "gross_margin_pct": 67.5,
+      "operating_margin_pct": -29.7,
+      "z_eps": 0.24,
+      "z_rev": 2.16
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2025-10-31",
+    "fiscal_quarter": "Q4 FY2025",
+    "score": 83.6,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 0.7,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.578,
+      "z_rev_growth": 0.823,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.87,
+      "eps_yoy_pct": 11.2,
+      "revenue": 1212909000.0,
+      "rev_yoy_pct": 28.7,
+      "gross_margin_pct": 67.8,
+      "operating_margin_pct": -27.2,
+      "z_eps": 0.47,
+      "z_rev": 1.94
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2026-01-31",
+    "fiscal_quarter": "Q1 FY2026",
+    "score": 59.8,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.693,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.563,
+      "z_rev_growth": 0.824,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.9,
+      "eps_yoy_pct": 8.2,
+      "revenue": 1283994000.0,
+      "rev_yoy_pct": 30.1,
+      "gross_margin_pct": 66.8,
+      "operating_margin_pct": -24.8,
+      "z_eps": 0.38,
+      "z_rev": 1.94
+    }
+  },
+  {
+    "ticker": "snow",
+    "earnings_date": "2026-04-30",
+    "fiscal_quarter": "Q2 FY2026",
+    "score": 75.2,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.928,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 1.0,
+      "z_rev_growth": 0.856,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.86,
+      "eps_yoy_pct": 33.3,
+      "revenue": 1390951000.0,
+      "rev_yoy_pct": 33.5,
+      "gross_margin_pct": 66.6,
+      "operating_margin_pct": -23.4,
+      "z_eps": 3.0,
+      "z_rev": 2.14
+    }
+  }
+]

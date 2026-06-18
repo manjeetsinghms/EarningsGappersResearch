@@ -1,0 +1,123 @@
+S&P 500 POST-EARNINGS GAP-UP ANALYSIS — SUMMARY
+===================================================
+
+Universe: S&P 500 (~500 stocks)
+Period:   ~10 years per ticker
+Source:   yfinance (no earnings quality score computed)
+Database: 11,771 quarterly earnings events across 499 tickers
+
+Qualifying events (gap >3%, bullish close, vol >1.5x): 600 events across 212 tickers
+
+======================================================================
+1. FOLLOW-THROUGH ANALYSIS
+======================================================================
+
+Day 2 Open-to-Close Return (600 events):
+  Mean: +0.50%  |  Median: +0.38%  |  Win Rate: 56.5%
+
+Day 3 Open-to-Close Return (600 events):
+  Mean: +0.19%  |  Median: +0.05%  |  Win Rate: 51.2%
+
+Support Level Breach Rates (Vol >1.5x):
+  Closed below Day 1 Close within 5 days: 68.9%
+  Closed below Day 1 Low within 5 days:   22.2%  --> Day 1 Low holds 78%
+
+Average Return from Day 1 Close (close-to-close):
+  1 day:  +0.80% (54.2% WR)
+  2 days: +1.20% (56.2% WR)
+  3 days: +1.25% (57.4% WR)
+  4 days: +1.17% (58.3% WR)
+  5 days: +1.14% (56.6% WR)
+
+======================================================================
+2. PULLBACK-BUY STRATEGY WITH 1 ATR STOP (Vol >1.5x)
+======================================================================
+
+Entry: Close below Day 1 close but above Day 1 low
+Stop:  Entry price - 1 ATR(14)
+Return: Close-to-close
+
+--- Hold 1 Day ---
+  Trades:        387
+  Win Rate:      55.3%
+  Stopped Out:   11.4%
+  Mean Return:   +0.34%
+  Profit Factor: 1.42
+  Sharpe Ratio:  2.02 (annualized)
+  Cumulative:    +132.9%
+
+--- Hold 5 Days ---
+  Trades:        386
+  Win Rate:      50.3%
+  Stopped Out:   36.0%
+  Mean Return:   +0.49%
+  Profit Factor: 1.33
+  Sharpe Ratio:  0.77 (annualized)
+  Cumulative:    +187.8%
+
+--- Hold 10 Days ---
+  Trades:        384
+  Win Rate:      44.3%
+  Stopped Out:   51.0%
+  Mean Return:   +0.76%
+  Profit Factor: 1.40
+  Sharpe Ratio:  0.66 (annualized)
+  Cumulative:    +293.0%
+
+======================================================================
+3. VIX REGIME ANALYSIS (1D Hold)
+======================================================================
+
+  VIX   <18:  174 trades,  77 losses (44.3%),  97 wins, mean ret: +0.40%
+  VIX 18-25:  154 trades,  63 losses (40.9%),  91 wins, mean ret: +0.37%
+  VIX   >25:   59 trades,  33 losses (55.9%),  26 wins, mean ret: +0.11%
+
+Note: High VIX (>25) shows notably higher loss rate and lower mean return.
+
+======================================================================
+4. OPEN-TO-CLOSE vs CLOSE-TO-CLOSE (1D Hold)
+======================================================================
+
+                    Open-to-Close    Close-to-Close
+  Mean Return:           +0.27%           +0.39%
+  Win Rate:              51.4%            55.8%
+  Profit Factor:          1.37             1.51
+  Sharpe (ann):           1.80             2.33
+  Cumulative:           +102.8%          +151.6%
+
+Both return types show positive edge. C2C stronger due to overnight component.
+
+======================================================================
+5. CROSS-INDEX COMPARISON
+======================================================================
+
+              S&P 100   Nasdaq-100   S&P 500
+  1D Trades:     105         158        387
+  1D WR:       63.8%       55.1%      55.3%
+  1D Sharpe:    4.95        2.55       2.02
+  1D PF:        2.37        1.54       1.42
+  1D Cumul:   +98.1%      +72.6%    +132.9%
+
+  D1 Low
+  Holds:      79-82%      76-78%       78%
+
+The edge is strongest in the S&P 100 (highest quality, most liquid stocks)
+and diminishes somewhat as we expand to the broader S&P 500 universe, but
+remains statistically significant with a Sharpe above 2.0 for 1-day hold.
+
+======================================================================
+FILES IN THIS FOLDER
+======================================================================
+
+Charts:
+  sp500_earnings_gapup_support_levels.png    - Breach rate bar charts
+  sp500_earnings_gapup_pullback_strategy.png - Return distribution histograms
+  sp500_earnings_gapup_pullback_edge.png     - Win rate by hold period
+  sp500_earnings_gapup_strategy_slide.png    - Investor-facing strategy slide
+  sp500_vix_regime_losing_trades.png         - VIX regime analysis chart
+  sp500_o2c_vs_c2c_slide.png                - O2C vs C2C comparison slide
+
+Logs:
+  sp500_followthrough_log.txt    - Full follow-through analysis output
+  sp500_atr_stop_log.txt         - Full ATR stop strategy output
+  sp500_o2c_vs_c2c_log.txt       - O2C vs C2C analysis output

@@ -1,0 +1,72 @@
+TIERED STRATEGY — 15-Year Backtest (June 2011 – June 2026)
+======================================================================
+Period: 2011-06-15 to 2026-06-15
+Mega/Large: gap>3% vol>1.5x, 0.5x ATR stop
+Mid/Small:  gap>5% vol>2.0x, 1.0x ATR stop
+
+Mega (>$200B)  (gap>3%, vol>1.5x, 0.5x ATR)
+  Trades:      200
+  Win Rate:    48.5%
+  Stopped Out: 37.0%
+  R/trade:     +0.136R
+  R-PF:        1.33
+  R-Sharpe:    +1.82
+  R-Cumul:     +27.3R
+
+Large ($50-200B)  (gap>3%, vol>1.5x, 0.5x ATR)
+  Trades:      350
+  Win Rate:    51.1%
+  Stopped Out: 37.4%
+  R/trade:     +0.089R
+  R-PF:        1.21
+  R-Sharpe:    +1.27
+  R-Cumul:     +31.0R
+
+Mid ($15-50B)  (gap>5%, vol>2.0x, 1.0x ATR)
+  Trades:      223
+  Win Rate:    53.4%
+  Stopped Out: 6.7%
+  R/trade:     +0.126R
+  R-PF:        1.63
+  R-Sharpe:    +2.73
+  R-Cumul:     +28.2R
+
+Small (<$15B)  (gap>5%, vol>2.0x, 1.0x ATR)
+  Trades:      82
+  Win Rate:    56.1%
+  Stopped Out: 14.6%
+  R/trade:     +0.054R
+  R-PF:        1.24
+  R-Sharpe:    +1.24
+  R-Cumul:     +4.5R
+
+------------------------------------------------------------
+COMBINED (ALL BUCKETS)
+  Trades:      855
+  Win Rate:    51.6%
+  Stopped Out: 27.1%
+  R/trade:     +0.106R
+  R-PF:        1.31
+  R-Sharpe:    +1.67
+  R-Cumul:     +90.9R
+  Raw Mean:    +0.255%
+  Raw Sharpe:  +1.78
+  Raw Cumul:   +217.6%
+
+YEARLY BREAKDOWN
+  2011: -16.0R  (40 trades)
+  2012: +1.0R  (52 trades)
+  2013: +1.2R  (57 trades)
+  2014: +4.4R  (52 trades)
+  2015: -5.6R  (59 trades)
+  2016: +4.3R  (43 trades)
+  2017: +18.5R  (51 trades)
+  2018: +7.4R  (59 trades)
+  2019: +3.4R  (60 trades)
+  2020: +0.4R  (52 trades)
+  2021: +9.7R  (32 trades)
+  2022: +17.2R  (63 trades)
+  2023: +8.3R  (67 trades)
+  2024: +19.1R  (72 trades)
+  2025: +16.4R  (51 trades)
+  2026: +1.3R  (45 trades)

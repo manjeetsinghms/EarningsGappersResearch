@@ -1,0 +1,125 @@
+S&P 500 POST-EARNINGS GAP-DOWN (SHORT SIDE) ANALYSIS — SUMMARY
+===================================================================
+
+Universe: S&P 500 (~500 stocks)
+Period:   ~10 years per ticker
+Source:   yfinance
+Database: 11,771 quarterly earnings events across 499 tickers
+
+Qualifying events (gap <-3%, bearish close, vol >1.5x): 573 events across 209 tickers
+
+======================================================================
+1. FOLLOW-THROUGH ANALYSIS
+======================================================================
+
+Day 2 Open-to-Close Return (573 events, raw — not short P&L):
+  Mean: -0.13%  |  Median: -0.14%  |  Down Rate: 52.7%
+
+Day 3 Open-to-Close Return (573 events):
+  Mean: -0.14%  |  Median: -0.16%  |  Down Rate: 53.8%
+
+Resistance Level Breach Rates (Vol >1.5x):
+  Closed above Day 1 Close within 5 days: 71.2%
+  Closed above Day 1 High within 5 days:  28.1%  --> Day 1 High holds 72%
+
+Average Return from Day 1 Close (close-to-close, raw long perspective):
+  1 day:  -0.07% (49.7% up)   <-- slight short-side edge
+  2 days: -0.35% (45.0% up)   <-- strongest short-side edge
+  3 days: -0.32% (47.6% up)
+  4 days: -0.01% (50.1% up)   <-- edge fades
+  5 days: +0.17% (49.4% up)   <-- reversed, long bias takes over
+
+======================================================================
+2. BOUNCE-SHORT STRATEGY WITH 1 ATR STOP (Vol >1.5x)
+======================================================================
+
+Entry: Close above Day 1 close but below Day 1 high (bounce into resistance)
+Stop:  Entry price + 1 ATR(14)
+Return: (entry - exit) / entry (short return)
+
+--- Hold 1 Day ---
+  Trades:        379
+  Win Rate:      49.9%           ** NO EDGE **
+  Stopped Out:   10.0%
+  Mean Return:   -0.11%
+  Profit Factor: 0.89
+  Sharpe Ratio:  -0.62 (annualized)
+  Cumulative:    -42.0%
+
+--- Hold 5 Days ---
+  Trades:        378
+  Win Rate:      40.7%
+  Stopped Out:   43.1%
+  Mean Return:   -0.18%
+  Profit Factor: 0.91
+  Sharpe Ratio:  -0.26 (annualized)
+  Cumulative:    -68.6%
+
+--- Hold 10 Days ---
+  Trades:        376
+  Win Rate:      35.1%
+  Stopped Out:   54.8%
+  Mean Return:   -0.41%
+  Profit Factor: 0.83
+  Sharpe Ratio:  -0.34 (annualized)
+  Cumulative:    -153.6%
+
+======================================================================
+3. VIX REGIME ANALYSIS (1D Hold, Short)
+======================================================================
+
+  VIX   <18:  165 trades,  79 losses (47.9%),  86 wins, mean ret: -0.01%
+  VIX 18-25:  147 trades,  81 losses (55.1%),  66 wins, mean ret: -0.12%
+  VIX   >25:   67 trades,  30 losses (44.8%),  37 wins, mean ret: -0.33%
+
+No VIX regime produces a reliable short-side edge.
+
+======================================================================
+4. OPEN-TO-CLOSE vs CLOSE-TO-CLOSE (1D Hold, Short)
+======================================================================
+
+                    Open-to-Close    Close-to-Close
+  Mean Return:           -0.15%           -0.12%
+  Win Rate:              49.1%            50.1%
+  Profit Factor:          0.85             0.88
+  Sharpe (ann):          -0.86            -0.68
+  Cumulative:            -55.2%           -45.5%
+
+Both return types show negative edge. No way to make the short side work.
+
+======================================================================
+5. LONG vs SHORT COMPARISON (1-Day Hold, Vol >1.5x)
+======================================================================
+
+                    LONG (Buy)       SHORT (Sell)
+  Qualifying:       600 events       573 events
+  Trades:           387              379
+  Win Rate:         55.3%            49.9%
+  Mean Return:      +0.34%           -0.11%
+  Profit Factor:    1.42             0.89
+  Sharpe Ratio:     +2.02            -0.62
+  Cumulative:       +132.9%          -42.0%
+  D1 Level Holds:   78% (Low)        72% (High)
+
+The asymmetry is stark:
+- Long side: consistent, statistically significant edge
+- Short side: no edge, consistent losses
+
+This confirms the strategy is long-only. The Day 1 Low acts as
+institutional support (buy-the-dip), while the Day 1 High does
+NOT act as reliable resistance for shorting.
+
+======================================================================
+FILES IN THIS FOLDER
+======================================================================
+
+Charts:
+  sp500_short_resistance_levels.png      - Resistance breach rate charts
+  sp500_long_vs_short_comparison.png     - Side-by-side long vs short
+  sp500_short_strategy_slide.png         - Investor-facing strategy slide
+  sp500_short_vix_regime.png             - VIX regime analysis chart
+
+Logs:
+  sp500_short_followthrough_log.txt      - Full follow-through analysis
+  sp500_short_atr_stop_log.txt           - Full ATR stop strategy output
+  sp500_short_o2c_vs_c2c_log.txt         - O2C vs C2C analysis output

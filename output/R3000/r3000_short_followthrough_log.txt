@@ -1,0 +1,49 @@
+
+======================================================================
+  SHORT: Gap <-3%, Bearish Close Day 1, Volume >1.5x
+  Sample: 7111 earnings events across 1914 tickers
+======================================================================
+
+--- DAY 2 & DAY 3 OPEN-TO-CLOSE RETURNS (raw, long perspective) ---
+
+Day 2 Open-to-Close Return:
+  N = 7111
+  Mean:   -0.03%
+  Median: +0.00%
+  Down Rate (short wins): 3538/7111 (49.8%)
+
+Day 3 Open-to-Close Return:
+  N = 7110
+  Mean:   +0.06%
+  Median: -0.06%
+  Down Rate (short wins): 3597/7110 (50.6%)
+
+--- CLOSED ABOVE EARNINGS DAY 1 CLOSE WITHIN N TRADING DAYS ---
+
+  Days After    Above   of Total    % Above
+--------------------------------------------
+           1     3495       7111      49.1%
+           2     4295       7110      60.4%
+           3     4663       7108      65.6%
+           4     4933       7105      69.4%
+           5     5118       7105      72.0%
+
+--- CLOSED ABOVE EARNINGS DAY 1 HIGH WITHIN N TRADING DAYS ---
+
+  Days After    Above   of Total    % Above
+--------------------------------------------
+           1      440       7111       6.2%
+           2      826       7110      11.6%
+           3     1106       7108      15.6%
+           4     1370       7105      19.3%
+           5     1588       7105      22.4%
+
+--- AVERAGE RETURN FROM DAY 1 CLOSE (close-to-close, raw long) ---
+
+   Day   Mean Ret   Median Ret       % Up      N
+------------------------------------------------
+     1d     +0.08%       -0.02%      49.1%   7111
+     2d     +0.14%       -0.03%      49.4%   7110
+     3d     +0.17%       -0.02%      49.3%   7108
+     4d     +0.29%       +0.00%      50.0%   7105
+     5d     +0.34%       +0.04%      50.2%   7105

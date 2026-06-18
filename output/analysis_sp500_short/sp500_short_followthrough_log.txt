@@ -1,0 +1,77 @@
+Loaded 11771 rows from sp500_earnings_gappers.csv
+Short-side filter (gap<-3%, bearish close, vol>1.5x): 573 cases across 209 tickers
+Fetching day 2-6 data...
+  ... 10/209 tickers done
+  ... 20/209 tickers done
+  ... 30/209 tickers done
+  ... 40/209 tickers done
+  ... 50/209 tickers done
+  ... 60/209 tickers done
+  ... 70/209 tickers done
+  ... 80/209 tickers done
+  ... 90/209 tickers done
+  ... 100/209 tickers done
+  ... 110/209 tickers done
+  ... 120/209 tickers done
+  ... 130/209 tickers done
+  ... 140/209 tickers done
+  ... 150/209 tickers done
+  ... 160/209 tickers done
+  ... 170/209 tickers done
+  ... 180/209 tickers done
+  ... 190/209 tickers done
+  ... 200/209 tickers done
+Got follow-through data for 573 cases
+
+======================================================================
+  SHORT SIDE: Gap <-3%, Bearish Close Day 1, Volume >1.5x
+  Sample: 573 earnings events across 209 tickers
+======================================================================
+
+--- DAY 2 & DAY 3 OPEN-TO-CLOSE RETURNS (raw, not short P&L) ---
+
+Day 2 Open-to-Close Return:
+  N = 573
+  Mean:   -0.13%
+  Median: -0.14%
+  Std:    3.01%
+  Win Rate (>0%): 271/573 (47.3%)
+  Min: -15.74%  Max: +28.90%
+
+Day 3 Open-to-Close Return:
+  N = 573
+  Mean:   -0.14%
+  Median: -0.16%
+  Std:    2.40%
+  Win Rate (>0%): 265/573 (46.2%)
+  Min: -10.95%  Max: +17.22%
+
+--- CLOSED ABOVE EARNINGS DAY 1 CLOSE WITHIN N TRADING DAYS ---
+
+  Days After    Above   of Total    % Above
+--------------------------------------------
+           1      285        573      49.7%
+           2      339        573      59.2%
+           3      368        573      64.2%
+           4      395        573      68.9%
+           5      408        573      71.2%
+
+--- CLOSED ABOVE EARNINGS DAY 1 HIGH WITHIN N TRADING DAYS ---
+
+  Days After    Above   of Total    % Above
+--------------------------------------------
+           1       40        573       7.0%
+           2       78        573      13.6%
+           3      103        573      18.0%
+           4      139        573      24.3%
+           5      161        573      28.1%
+
+--- AVERAGE RETURN FROM DAY 1 CLOSE (close-to-close, raw long) ---
+
+   Day   Mean Ret   Median Ret   Win Rate      N
+------------------------------------------------
+     1d     -0.07%       -0.02%      49.7%    573
+     2d     -0.35%       -0.33%      45.0%    573
+     3d     -0.32%       -0.23%      47.6%    573
+     4d     -0.01%       +0.02%      50.1%    573
+     5d     +0.17%       -0.08%      49.4%    573

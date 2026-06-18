@@ -1,0 +1,548 @@
+[
+  {
+    "ticker": "velo",
+    "earnings_date": "2022-12-31",
+    "fiscal_quarter": "Q4 FY2022",
+    "score": 38.6,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.573,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.224,
+      "z_rev_growth": 0.921,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.18,
+      "eps_yoy_pct": -94.3,
+      "revenue": 27729000.0,
+      "rev_yoy_pct": 166.4,
+      "gross_margin_pct": -1.0,
+      "operating_margin_pct": -86.4,
+      "z_eps": -1.66,
+      "z_rev": 2.53
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2023-03-31",
+    "fiscal_quarter": "Q1 FY2023",
+    "score": 47.3,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.651,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.516,
+      "z_rev_growth": 0.786,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -0.19,
+      "eps_yoy_pct": 47.2,
+      "revenue": 26687000.0,
+      "rev_yoy_pct": 118.4,
+      "gross_margin_pct": 9.5,
+      "operating_margin_pct": -90.9,
+      "z_eps": 0.09,
+      "z_rev": 1.72
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2023-06-30",
+    "fiscal_quarter": "Q2 FY2023",
+    "score": 33.8,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.337,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.061,
+      "z_rev_growth": 0.614,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -4.1,
+      "eps_yoy_pct": -750.8,
+      "revenue": 25134000.0,
+      "rev_yoy_pct": 27.9,
+      "gross_margin_pct": 10.1,
+      "operating_margin_pct": -102.3,
+      "z_eps": -2.64,
+      "z_rev": 0.68
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2023-09-30",
+    "fiscal_quarter": "Q3 FY2023",
+    "score": 30.9,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.437,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.284,
+      "z_rev_growth": 0.59,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": -3.37,
+      "eps_yoy_pct": -722.0,
+      "revenue": 23167000.0,
+      "rev_yoy_pct": 21.2,
+      "gross_margin_pct": 0.7,
+      "operating_margin_pct": -111.6,
+      "z_eps": -1.3,
+      "z_rev": 0.54
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2023-12-31",
+    "fiscal_quarter": "Q4 FY2023",
+    "score": 0,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.0,
+      "surprise_trend": 0.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.0,
+      "z_rev_growth": 0.0,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.0
+    },
+    "raw_values": {
+      "eps": -16.31,
+      "eps_yoy_pct": -9161.1,
+      "revenue": 2455000.0,
+      "rev_yoy_pct": -91.1,
+      "gross_margin_pct": -1283.0,
+      "operating_margin_pct": -2339.6,
+      "z_eps": -3.0,
+      "z_rev": -3.0
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2024-03-31",
+    "fiscal_quarter": "Q1 FY2024",
+    "score": 12.5,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.085,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.0,
+      "z_rev_growth": 0.169,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -55.51,
+      "eps_yoy_pct": null,
+      "revenue": 9786000.0,
+      "rev_yoy_pct": -63.3,
+      "gross_margin_pct": -28.8,
+      "operating_margin_pct": -211.1,
+      "z_eps": -3.0,
+      "z_rev": -1.98
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2024-06-30",
+    "fiscal_quarter": "Q2 FY2024",
+    "score": 55.8,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.386,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.55,
+      "z_rev_growth": 0.222,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.65,
+      "eps_yoy_pct": 140.2,
+      "revenue": 10344000.0,
+      "rev_yoy_pct": -58.8,
+      "gross_margin_pct": -28.0,
+      "operating_margin_pct": -187.7,
+      "z_eps": 0.3,
+      "z_rev": -1.67
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2024-09-30",
+    "fiscal_quarter": "Q3 FY2024",
+    "score": 19.1,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.229,
+      "surprise_trend": 0.375
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.223,
+      "z_rev_growth": 0.235,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.0
+    },
+    "raw_values": {
+      "eps": -35.52,
+      "eps_yoy_pct": -954.0,
+      "revenue": 8247000.0,
+      "rev_yoy_pct": -64.4,
+      "gross_margin_pct": 49.4,
+      "operating_margin_pct": -213.8,
+      "z_eps": -1.66,
+      "z_rev": -1.59
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2024-12-31",
+    "fiscal_quarter": "Q4 FY2024",
+    "score": 43.9,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.678,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.687,
+      "z_rev_growth": 0.67,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 7.06,
+      "eps_yoy_pct": 143.3,
+      "revenue": 12626000.0,
+      "rev_yoy_pct": 414.3,
+      "gross_margin_pct": -3.5,
+      "operating_margin_pct": -167.0,
+      "z_eps": 1.12,
+      "z_rev": 1.02
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2025-03-31",
+    "fiscal_quarter": "Q1 FY2025",
+    "score": 46.8,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.702,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.913,
+      "z_rev_growth": 0.491,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -1.87,
+      "eps_yoy_pct": 96.6,
+      "revenue": 9320000.0,
+      "rev_yoy_pct": -4.8,
+      "gross_margin_pct": 7.5,
+      "operating_margin_pct": -123.6,
+      "z_eps": 2.48,
+      "z_rev": -0.05
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2025-06-30",
+    "fiscal_quarter": "Q2 FY2025",
+    "score": 51.6,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.525,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.48,
+      "z_rev_growth": 0.57,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.94,
+      "eps_yoy_pct": -157.0,
+      "revenue": 13572000.0,
+      "rev_yoy_pct": 31.2,
+      "gross_margin_pct": -11.7,
+      "operating_margin_pct": -85.4,
+      "z_eps": -0.12,
+      "z_rev": 0.42
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2025-09-30",
+    "fiscal_quarter": "Q3 FY2025",
+    "score": 75.7,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.71,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.767,
+      "z_rev_growth": 0.653,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": -0.65,
+      "eps_yoy_pct": 98.2,
+      "revenue": 13640000.0,
+      "rev_yoy_pct": 65.4,
+      "gross_margin_pct": 3.2,
+      "operating_margin_pct": -73.3,
+      "z_eps": 1.6,
+      "z_rev": 0.92
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2025-12-31",
+    "fiscal_quarter": "Q4 FY2025",
+    "score": 19.1,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.397,
+      "surprise_trend": 0.375
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.44,
+      "z_rev_growth": 0.355,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.0
+    },
+    "raw_values": {
+      "eps": -0.87,
+      "eps_yoy_pct": -112.3,
+      "revenue": 9441000.0,
+      "rev_yoy_pct": -25.2,
+      "gross_margin_pct": -73.6,
+      "operating_margin_pct": -231.0,
+      "z_eps": -0.36,
+      "z_rev": -0.87
+    }
+  },
+  {
+    "ticker": "velo",
+    "earnings_date": "2026-03-31",
+    "fiscal_quarter": "Q1 FY2026",
+    "score": 51.5,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.684,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.512,
+      "z_rev_growth": 0.857,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.28,
+      "eps_yoy_pct": 85.0,
+      "revenue": 13816000.0,
+      "rev_yoy_pct": 48.2,
+      "gross_margin_pct": 17.2,
+      "operating_margin_pct": -50.3,
+      "z_eps": 0.07,
+      "z_rev": 2.14
+    }
+  }
+]

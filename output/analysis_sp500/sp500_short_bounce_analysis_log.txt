@@ -1,0 +1,18 @@
+SHORT BOUNCE ANALYSIS — Custom Setup (15yr SP500)
+======================================================================
+
+Setup:
+  - Gap < -3%, bearish close (close < open), vol > 1.5x
+  - Day 0 close in bottom 1/3 of Day 0 range
+  - Day 1 or Day 2: close > 1/2 Day 0 range AND green bar (close > open)
+  - Short next day: open-to-close return
+
+Total setups: 222
+Win Rate:      53.6%
+Mean Return:   +0.240%
+Median Return: +0.155%
+Sharpe (ann):  +1.61
+Profit Factor: 1.32
+Avg Win:       +1.845%
+Avg Loss:      -1.613%
+Cumulative:    +53.4%

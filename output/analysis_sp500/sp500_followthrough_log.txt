@@ -1,0 +1,80 @@
+Loaded 11771 rows from sp500_earnings_gappers.csv
+Base filter (gap>3%, bullish close, vol>1.5x): 600 cases
+
+Fetching day 2-6 data for 212 unique tickers...
+  ... 10/212 tickers done
+  ... 20/212 tickers done
+  ... 30/212 tickers done
+  ... 40/212 tickers done
+  ... 50/212 tickers done
+  ... 60/212 tickers done
+  ... 70/212 tickers done
+  ... 80/212 tickers done
+  ... 90/212 tickers done
+  ... 100/212 tickers done
+  ... 110/212 tickers done
+  ... 120/212 tickers done
+  ... 130/212 tickers done
+  ... 140/212 tickers done
+  ... 150/212 tickers done
+  ... 160/212 tickers done
+  ... 170/212 tickers done
+  ... 180/212 tickers done
+  ... 190/212 tickers done
+  ... 200/212 tickers done
+  ... 210/212 tickers done
+
+Got follow-through data for 600 cases
+
+======================================================================
+  BASE: Gap >3%, Bullish Close Day 1, Volume >1.5x
+  Sample: 600 earnings events across 212 tickers
+======================================================================
+
+--- DAY 2 & DAY 3 OPEN-TO-CLOSE RETURNS ---
+
+Day 2 Open-to-Close Return:
+  N = 600
+  Mean:   +0.50%
+  Median: +0.38%
+  Std:    3.18%
+  Win Rate (>0%): 339/600 (56.5%)
+  Min: -9.44%  Max: +21.18%
+
+Day 3 Open-to-Close Return:
+  N = 600
+  Mean:   +0.19%
+  Median: +0.05%
+  Std:    2.47%
+  Win Rate (>0%): 307/600 (51.2%)
+  Min: -9.33%  Max: +15.59%
+
+--- CLOSED BELOW EARNINGS DAY 1 CLOSE WITHIN N TRADING DAYS ---
+
+  Days After    Below   of Total    % Below
+--------------------------------------------
+           1      274        600      45.7%
+           2      341        600      56.8%
+           3      374        599      62.4%
+           4      397        599      66.3%
+           5      413        599      68.9%
+
+--- CLOSED BELOW EARNINGS DAY 1 LOW WITHIN N TRADING DAYS ---
+
+  Days After    Below   of Total    % Below
+--------------------------------------------
+           1       40        600       6.7%
+           2       66        600      11.0%
+           3       94        599      15.7%
+           4      110        599      18.4%
+           5      133        599      22.2%
+
+--- AVERAGE RETURN FROM DAY 1 CLOSE (close-to-close) ---
+
+   Day   Mean Ret   Median Ret   Win Rate      N
+------------------------------------------------
+     1d     +0.80%       +0.28%      54.2%    600
+     2d     +1.20%       +0.52%      56.2%    600
+     3d     +1.25%       +0.77%      57.4%    599
+     4d     +1.17%       +0.73%      58.3%    599
+     5d     +1.14%       +0.63%      56.6%    599

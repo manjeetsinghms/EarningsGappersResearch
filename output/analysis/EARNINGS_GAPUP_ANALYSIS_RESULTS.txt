@@ -1,0 +1,323 @@
+================================================================================
+POST-EARNINGS GAP-UP FOLLOW-THROUGH ANALYSIS — FULL RESULTS
+================================================================================
+
+Data Source:  S&P 100 Earnings Gappers Database (99 tickers, 3,896 quarterly
+              earnings events, ~10 years of history per ticker)
+Generated:    June 2026
+
+
+================================================================================
+1. SCREENING CRITERIA
+================================================================================
+
+Three filters applied to identify high-conviction post-earnings gap-ups:
+
+  1. Gap > 3%
+     Post-earnings open vs prior close exceeds +3%.
+
+  2. Bullish Close on Day 1
+     Earnings reaction day closes above its open (buyers held control intraday).
+
+  3. High Volume
+     Reaction day volume exceeds a threshold multiple of the trailing 63-day
+     (3-month) average daily volume. Two thresholds tested:
+       - Vol > 1.5x average (152 qualifying cases, 45 tickers)
+       - Vol > 3.0x average ( 76 qualifying cases, 27 tickers)
+
+
+================================================================================
+2. DAY 2 & DAY 3 OPEN-TO-CLOSE RETURNS
+================================================================================
+
+After a qualifying gap-up, what are the next-day returns?
+
+                          Vol > 1.5x (n=152)        Vol > 3.0x (n=76)
+                          -------------------       -------------------
+Day 2 O2C Mean:           +0.87%                    +1.15% (*)
+Day 2 O2C Median:         +0.58%                    +0.39%
+Day 2 O2C Win Rate:       59.9%                     58.8%
+
+Day 3 O2C Mean:           +0.14%                    -0.19%
+Day 3 O2C Median:         -0.12%                    -0.25%
+Day 3 O2C Win Rate:       46.1%                     42.4%
+
+(*) Higher volume shows a slightly higher Day 2 mean but lower win rate.
+
+Finding: Day 2 has a modest positive edge (~60% WR, +0.87% mean). Day 3 is
+essentially a coin flip. The gap-up momentum fades quickly.
+
+
+================================================================================
+3. CLOSED BELOW EARNINGS DAY 1 CLOSE — WITHIN N TRADING DAYS
+================================================================================
+
+How often does the stock close below the Day 1 close on any of the next N days?
+
+  Days After        Vol > 1.5x (n=152)     Vol > 3.0x (n=76)
+  ----------        -------------------     ------------------
+       1                  44.7%                   50.0%
+       2                  57.2%                   60.5%
+       3                  65.8%                   69.7%
+       4                  69.7%                   72.4%
+       5                  72.4%                   76.3%
+
+Finding: ~72-76% of gap-ups see a close below the Day 1 close within 5 days.
+This is NORMAL — it does not mean the gap failed. The close is breached
+frequently because normal daily volatility easily reaches a few percent.
+Higher-volume gap-ups are slightly more likely to breach the close (wider
+intraday ranges create a higher close relative to the low).
+
+
+================================================================================
+4. CLOSED BELOW EARNINGS DAY 1 LOW — WITHIN N TRADING DAYS
+================================================================================
+
+How often does the stock close below the Day 1 LOW on any of the next N days?
+
+  Days After        Vol > 1.5x (n=152)     Vol > 3.0x (n=76)
+  ----------        -------------------     ------------------
+       1                   4.6%                    3.9%
+       2                  11.2%                    7.9%
+       3                  15.1%                   11.8%
+       4                  17.8%                   14.5%
+       5                  21.1%                   18.4%
+
+  Day 1 Low holds as support:
+    Vol > 1.5x:  79% of the time (within 5 days)
+    Vol > 3.0x:  82% of the time (within 5 days)
+
+Finding: The Day 1 low is a far stronger support level. Only ~18-21% of cases
+breach it within 5 days. Higher volume (3.0x) makes this support even stronger
+(82% hold rate vs 79%). The Day 1 low represents the level where institutional
+buyers stepped in most aggressively during the gap-up day.
+
+
+================================================================================
+5. AVERAGE RETURN FROM DAY 1 CLOSE (CLOSE-TO-CLOSE)
+================================================================================
+
+If you bought at the Day 1 close and held for N days:
+
+  Hold Period     Vol > 1.5x                    Vol > 3.0x
+  -----------     -------------------------     -------------------------
+     1 day        +1.07% (55.3% WR, n=152)      —
+     2 days       +1.15% (59.2% WR)             —
+     3 days       +1.47% (57.9% WR)             —
+     4 days       +1.56% (57.2% WR)             —
+     5 days       +1.97% (57.9% WR)             —
+
+Finding: Positive drift continues for 5 days after the gap. The stock trends
+higher on average despite frequent dips below the Day 1 close.
+
+
+================================================================================
+6. EARNINGS QUALITY SCORE IMPROVEMENT FILTER
+================================================================================
+
+Does adding "EQ score improved vs prior quarter" (85 of 152 base cases)
+improve follow-through?
+
+                          Base (n=152)            + Score Improved (n=85)
+                          ---------------         ----------------------
+Day 2 O2C:               +0.87% (60% WR)         +1.15% (59% WR)
+Day 3 O2C:               +0.14% (46% WR)         -0.19% (42% WR)
+Below D1 Close in 5d:    72.4%                    74.1%
+Below D1 Low in 5d:      21.1%                    27.1%
+
+Finding: The score improvement filter does NOT improve follow-through. The
+market reaction (gap + volume + bullish close) already prices in the quality
+signal on Day 1. Adding a fundamental filter on top of a strong technical
+setup provides no additional edge for short-term trades.
+
+
+================================================================================
+7. PULLBACK-BUY STRATEGY (NO STOP)
+================================================================================
+
+Strategy: After a qualifying gap-up, wait for a pullback day that closes
+BELOW the Day 1 close but ABOVE the Day 1 low. Buy at that close.
+
+                          Vol > 1.5x              Vol > 3.0x
+                          ---------------         ---------------
+  Hold 1 Day:
+    Trades:               102                     52
+    Win Rate:             66%                     67%
+    Mean Return:          +0.99%                  +0.70%
+
+  Hold 2 Days:
+    Trades:               102                     52
+    Win Rate:             57%                     58%
+    Mean Return:          +1.07%                  +1.07%
+
+  Hold 3 Days:
+    Trades:               102                     52
+    Win Rate:             54%                     54%
+    Mean Return:          +1.30%                  +0.94%
+
+Finding: The 1-day hold has the strongest edge (66-67% WR). The pullback
+into the Day 1 range represents a buying opportunity because the Day 1 low
+acts as strong support (holds 79-82% of the time). Win rate decays but
+mean return stays positive through 3 days.
+
+
+================================================================================
+8. PULLBACK-BUY STRATEGY WITH 1 ATR(14) STOP
+================================================================================
+
+Same entry as Section 7, but with a stop-loss at entry price minus 1 ATR(14).
+
+--- Vol > 1.5x ---
+
+  Hold 5 Days (max):
+    Trades:          105
+    Win Rate:        51.4% (54W / 51L)
+    Stopped Out:     39 (37.1%)
+    Mean Return:     +1.15%
+    Median Return:   +0.06%
+    Avg Win:         +5.12%
+    Avg Loss:        -3.06%
+    Profit Factor:   1.77
+    Expectancy:      +1.147% per trade
+    Cumulative:      +120.4% over 105 trades
+    Avg MFE:         +4.98% (max intraday gain before exit)
+
+    Held to expiry:  66 trades, +3.96% avg return, 82% WR
+    Stopped out:     39 trades, -3.61% avg return
+
+    Exit Day Distribution:
+      Day  1:  12 (11.4%)
+      Day  2:  10 ( 9.5%)
+      Day  3:  11 (10.5%)
+      Day  4:   4 ( 3.8%)
+      Day  5:  68 (64.8%)   <-- majority held to expiry
+
+  Hold 10 Days (max):
+    Trades:          105
+    Win Rate:        43.8% (46W / 59L)
+    Stopped Out:     55 (52.4%)
+    Mean Return:     +0.88%
+    Median Return:   -2.09%
+    Avg Win:         +6.42%
+    Avg Loss:        -3.44%
+    Profit Factor:   1.45
+    Expectancy:      +0.880% per trade
+    Cumulative:      +92.4% over 105 trades
+    Avg MFE:         +6.07%
+
+    Held to expiry:  50 trades, +5.86% avg return, 92% WR
+    Stopped out:     55 trades, -3.64% avg return
+
+--- Vol > 3.0x ---
+
+  Hold 5 Days (max):
+    Trades:          54
+    Win Rate:        48.1% (26W / 28L)
+    Stopped Out:     22 (40.7%)
+    Mean Return:     +0.57%
+    Profit Factor:   1.33
+    Expectancy:      +0.569% per trade
+    Cumulative:      +30.7% over 54 trades
+
+    Held to expiry:  32 trades, +3.67% avg return, 81% WR
+    Stopped out:     22 trades, -3.94% avg return
+
+  Hold 10 Days (max):
+    Trades:          54
+    Win Rate:        42.6% (23W / 31L)
+    Stopped Out:     29 (53.7%)
+    Mean Return:     +0.70%
+    Profit Factor:   1.34
+    Expectancy:      +0.696% per trade
+    Cumulative:      +37.6% over 54 trades
+
+    Held to expiry:  25 trades, +5.92% avg return, 92% WR
+    Stopped out:     29 trades, -3.81% avg return
+
+
+================================================================================
+9. KEY TAKEAWAYS
+================================================================================
+
+  1. DAY 1 LOW IS THE KEY LEVEL
+     After a qualified earnings gap-up (>3%, bullish close, high volume), the
+     Day 1 low holds as support 79-82% of the time within 5 trading days.
+     Higher volume (>3x) strengthens this support to 82%.
+
+  2. THE PULLBACK-BUY SETUP HAS AN EDGE
+     Buying when the stock pulls back below the Day 1 close but stays above
+     the Day 1 low produces a 66-67% win rate on a 1-day hold. This decays
+     to 54% by day 3 but remains above 50%.
+
+  3. 5-DAY HOLD IS THE SWEET SPOT WITH A STOP
+     The 1 ATR stop with 5-day hold produces the best risk-adjusted returns:
+       - Profit factor: 1.77 (every $1 risked returns $1.77 in wins)
+       - 82% win rate on trades held to expiry
+       - +120.4% cumulative over 105 trades
+     The 10-day hold adds stop-outs without proportional gain.
+
+  4. THE EDGE IS ASYMMETRIC
+     Win rate is only ~51% with the ATR stop, but avg win (+5.12%) is 1.67x
+     the avg loss (-3.06%). The stop cuts losers early while winners have
+     room to run.
+
+  5. EARNINGS QUALITY SCORE DOESN'T ADD SHORT-TERM EDGE
+     The EQ score improvement filter does not improve follow-through. The
+     market prices in the fundamental signal on Day 1. The edge comes from
+     the technical setup (gap + volume + pullback), not the quality score.
+
+  6. VOLUME THRESHOLD TRADE-OFF
+     Vol > 1.5x gives more trades (105 vs 54) with better cumulative results.
+     Vol > 3.0x gives stronger Day 1 low support but fewer trades and lower
+     profit factor. For a systematic strategy, 1.5x is preferred.
+
+
+================================================================================
+10. STRATEGY SUMMARY
+================================================================================
+
+  Setup:     S&P 100 stock gaps up >3% on earnings with bullish close and
+             volume >1.5x the 3-month average.
+
+  Entry:     Buy at close on the first day that closes below the earnings
+             Day 1 close but remains above the Day 1 low.
+
+  Stop:      Entry price minus 1 ATR(14).
+
+  Exit:      Close of Day 5 after entry, or stop hit, whichever comes first.
+
+  Results:   105 trades over ~10 years across 45 S&P 100 stocks.
+             51.4% win rate, 1.77 profit factor, +1.15% expectancy per trade.
+             +120.4% cumulative return.
+
+  Edge:      The Day 1 low acts as institutional support. Buying the pullback
+             into this range captures the mean-reversion back toward the Day 1
+             close and beyond, while the ATR stop limits downside when the
+             gap-up genuinely fails.
+
+
+================================================================================
+11. FILE REFERENCE
+================================================================================
+
+  Database & Scoring:
+    earnings_scorer.py                 Earnings quality scoring engine
+    earnings_gappers_db.py             S&P 100 database builder
+    output/sp100_earnings_gappers.csv  Main database (3,896 rows, 99 tickers)
+
+  Analysis Scripts:
+    followthrough_analysis.py          Base + score-improved follow-through
+    atr_stop_analysis.py               ATR stop pullback strategy backtest
+    plot_followthrough.py              Chart generation
+
+  Analysis Output:
+    output/followthrough_analysis_results.txt   Raw analysis output
+    output/pullback_atr_stop_trades.csv         Individual trade log
+    output/EARNINGS_GAPUP_ANALYSIS_RESULTS.txt  This file
+
+  Charts:
+    output/earnings_gapup_support_levels.png      Day 1 close vs low breach rates
+    output/earnings_gapup_pullback_strategy.png   Return distributions (6 panels)
+    output/earnings_gapup_pullback_edge.png       Win rate summary chart
+
+================================================================================

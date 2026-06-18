@@ -1,0 +1,154 @@
+
+======================================================================
+  BOUNCE-SHORT WITH 1 ATR STOP  --  Vol >1.5x
+======================================================================
+
+  --- Hold 1 Day (max) ---
+  Trades:        4800
+  Win Rate:      49.9% (2393W / 2407L)
+  Stopped Out:   568 (11.8%)
+  Mean Return:   -0.01%
+  Median Return: +0.00%
+  Avg Win:       +2.58%
+  Avg Loss:      -2.59%
+  Max Win:       +27.80%
+  Max Loss:      -24.37%
+  Profit Factor: 0.99
+  Expectancy:    -0.012% per trade
+  Sharpe Ratio:  -0.05 (annualized)
+  Cumulative:    -57.2% over 4800 trades
+  Avg MFE:       +2.46% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1: 4800 (100.0%) ########################################
+  Stopped trades avg return: -5.24%
+  Held-to-expiry avg return: +0.69% (WR: 57%)
+
+  --- Hold 5 Days (max) ---
+  Trades:        4798
+  Win Rate:      44.2% (2120W / 2678L)
+  Stopped Out:   1951 (40.7%)
+  Mean Return:   -0.15%
+  Median Return: -1.10%
+  Avg Win:       +5.32%
+  Avg Loss:      -4.48%
+  Max Win:       +44.14%
+  Max Loss:      -31.68%
+  Profit Factor: 0.94
+  Expectancy:    -0.148% per trade
+  Sharpe Ratio:  -0.16 (annualized)
+  Cumulative:    -709.6% over 4798 trades
+  Avg MFE:       +4.76% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1: 568 ( 11.8%) ####
+    Day  2: 511 ( 10.7%) ####
+    Day  3: 370 (  7.7%) ###
+    Day  4: 283 (  5.9%) ##
+    Day  5: 3066 ( 63.9%) #########################
+  Stopped trades avg return: -5.40%
+  Held-to-expiry avg return: +3.45% (WR: 74%)
+
+  --- Hold 10 Days (max) ---
+  Trades:        4794
+  Win Rate:      39.1% (1873W / 2921L)
+  Stopped Out:   2539 (53.0%)
+  Mean Return:   -0.06%
+  Median Return: -2.55%
+  Avg Win:       +7.58%
+  Avg Loss:      -4.96%
+  Max Win:       +85.13%
+  Max Loss:      -41.40%
+  Profit Factor: 0.98
+  Expectancy:    -0.062% per trade
+  Sharpe Ratio:  -0.04 (annualized)
+  Cumulative:    -295.5% over 4794 trades
+  Avg MFE:       +6.11% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1: 568 ( 11.8%) ####
+    Day  2: 511 ( 10.7%) ####
+    Day  3: 370 (  7.7%) ###
+    Day  4: 283 (  5.9%) ##
+    Day  5: 219 (  4.6%) #
+    Day  6: 176 (  3.7%) #
+    Day  7: 128 (  2.7%) #
+    Day  8: 104 (  2.2%) 
+    Day  9: 102 (  2.1%) 
+    Day 10: 2333 ( 48.7%) ###################
+  Stopped trades avg return: -5.41%
+  Held-to-expiry avg return: +5.96% (WR: 83%)
+
+======================================================================
+  BOUNCE-SHORT WITH 1 ATR STOP  --  Vol >3.0x
+======================================================================
+
+  --- Hold 1 Day (max) ---
+  Trades:        3057
+  Win Rate:      50.5% (1544W / 1513L)
+  Stopped Out:   339 (11.1%)
+  Mean Return:   -0.03%
+  Median Return: +0.05%
+  Avg Win:       +2.60%
+  Avg Loss:      -2.71%
+  Max Win:       +27.80%
+  Max Loss:      -24.37%
+  Profit Factor: 0.98
+  Expectancy:    -0.029% per trade
+  Sharpe Ratio:  -0.12 (annualized)
+  Cumulative:    -88.6% over 3057 trades
+  Avg MFE:       +2.49% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1: 3057 (100.0%) ########################################
+  Stopped trades avg return: -5.58%
+  Held-to-expiry avg return: +0.66% (WR: 57%)
+
+  --- Hold 5 Days (max) ---
+  Trades:        3056
+  Win Rate:      45.8% (1399W / 1657L)
+  Stopped Out:   1184 (38.7%)
+  Mean Return:   -0.11%
+  Median Return: -0.71%
+  Avg Win:       +5.25%
+  Avg Loss:      -4.64%
+  Max Win:       +39.20%
+  Max Loss:      -30.20%
+  Profit Factor: 0.96
+  Expectancy:    -0.113% per trade
+  Sharpe Ratio:  -0.12 (annualized)
+  Cumulative:    -345.2% over 3056 trades
+  Avg MFE:       +4.79% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1: 339 ( 11.1%) ####
+    Day  2: 306 ( 10.0%) ####
+    Day  3: 231 (  7.6%) ###
+    Day  4: 186 (  6.1%) ##
+    Day  5: 1994 ( 65.2%) ##########################
+  Stopped trades avg return: -5.69%
+  Held-to-expiry avg return: +3.42% (WR: 75%)
+
+  --- Hold 10 Days (max) ---
+  Trades:        3053
+  Win Rate:      40.6% (1241W / 1812L)
+  Stopped Out:   1550 (50.8%)
+  Mean Return:   -0.05%
+  Median Return: -2.47%
+  Avg Win:       +7.40%
+  Avg Loss:      -5.15%
+  Max Win:       +55.74%
+  Max Loss:      -41.40%
+  Profit Factor: 0.98
+  Expectancy:    -0.050% per trade
+  Sharpe Ratio:  -0.03 (annualized)
+  Cumulative:    -152.1% over 3053 trades
+  Avg MFE:       +6.13% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1: 339 ( 11.1%) ####
+    Day  2: 306 ( 10.0%) ####
+    Day  3: 231 (  7.6%) ###
+    Day  4: 186 (  6.1%) ##
+    Day  5: 122 (  4.0%) #
+    Day  6: 108 (  3.5%) #
+    Day  7:  80 (  2.6%) #
+    Day  8:  65 (  2.1%) 
+    Day  9:  62 (  2.0%) 
+    Day 10: 1554 ( 50.9%) ####################
+  Stopped trades avg return: -5.68%
+  Held-to-expiry avg return: +5.75% (WR: 83%)

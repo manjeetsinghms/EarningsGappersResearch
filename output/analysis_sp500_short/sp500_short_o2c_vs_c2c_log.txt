@@ -1,0 +1,24 @@
+  S&P 500 SHORT: 20/209
+  S&P 500 SHORT: 40/209
+  S&P 500 SHORT: 60/209
+  S&P 500 SHORT: 80/209
+  S&P 500 SHORT: 100/209
+  S&P 500 SHORT: 120/209
+  S&P 500 SHORT: 140/209
+  S&P 500 SHORT: 160/209
+  S&P 500 SHORT: 180/209
+  S&P 500 SHORT: 200/209
+
+============================================================
+  S&P 500 SHORT -- 1-Day Hold After Bounce Entry (379 trades)
+============================================================
+                    Open-to-Close    Close-to-Close
+  Mean Return:           -0.15%           -0.12%
+  Median Return:         -0.04%           +0.09%
+  Std Dev:                2.69%            2.79%
+  Win Rate:              49.1%            50.1%
+  Avg Win:               +1.62%           +1.81%
+  Avg Loss:              -1.85%           -2.06%
+  Profit Factor:          0.85             0.88
+  Sharpe (ann):          -0.86            -0.68
+  Cumulative:            -55.2%           -45.5%

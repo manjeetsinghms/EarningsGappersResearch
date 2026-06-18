@@ -1,0 +1,105 @@
+Bullish Gap - Day 1 Follow-Through Analysis
+======================================================================
+Qualifying: gap >= +5%, positive close Day 0, volume > 2x
+Total qualifying events: 4,716
+Day 1 Winner defined as: Day 1 Close > Day 0 High
+
+----------------------------------------------------------------------
+Q1: How many Day 1 closed above Day 0 highs?
+----------------------------------------------------------------------
+  Total events:                  4,716
+  Day 1 Close > Day 0 High:      1,332 (28.2%)
+  Day 1 Close <= Day 0 High:     3,384 (71.8%)
+  Avg Day 1 return (all):        0.17%
+  Avg Day 1 return (winners):    4.53%
+  Avg Day 1 return (losers):     -1.54%
+
+----------------------------------------------------------------------
+Q2: Where did Day 0 close within its range for Day 1 winners?
+    (0 = at low, 1 = at high; thirds: bottom <0.33, mid 0.33-0.67, top >0.67)
+----------------------------------------------------------------------
+
+  ALL qualifying events by Day 0 close position:
+    Range Third     Count      Day1 Winners    Win Rate     Avg Day1 Ret
+    -----------------------------------------------------------------
+    Bottom 1/3      301        21              7.0         % -0.27%
+    Middle 1/3      1,431      231             16.1        % 0.27%
+    Top 1/3         2,984      1,080           36.2        % 0.17%
+
+  Day 1 winners (close > Day 0 high) - distribution of Day 0 close position:
+    Bottom 1/3      21 (1.6%)
+    Middle 1/3      231 (17.3%)
+    Top 1/3         1,080 (81.1%)
+
+  Avg Day 0 range position (0=low, 1=high):
+    All events:   0.713
+    Day 1 winners:0.806
+    Day 1 losers: 0.677
+
+----------------------------------------------------------------------
+Q3: Are Day 1 winners a function of gap%?
+----------------------------------------------------------------------
+
+    Gap Bucket   Count      Day1 Winners    Win Rate     Avg Day1 Ret
+    -----------------------------------------------------------------
+    5-7%         1,463      413             28.2        % 0.08%
+    7-10%        1,402      396             28.2        % 0.05%
+    10-15%       1,040      275             26.4        % 0.14%
+    15-20%       425        124             29.2        % 0.36%
+    20%+         385        124             32.2        % 0.88%
+
+  Avg gap% for Day 1 winners: 11.0%
+  Avg gap% for Day 1 losers:  10.8%
+
+----------------------------------------------------------------------
+Q4: Are Day 1 winners a function of Day 0 range (as % of price)?
+----------------------------------------------------------------------
+
+    Range Bucket   Count      Day1 Winners    Win Rate     Avg Day1 Ret
+    -----------------------------------------------------------------
+    0-3%           36         14              38.9        % 0.71%
+    3-5%           341        97              28.4        % -0.05%
+    5-7%           701        204             29.1        % -0.02%
+    7-10%          1,153      314             27.2        % -0.16%
+    10%+           2,484      703             28.3        % 0.41%
+
+  Avg Day 0 range% for Day 1 winners: 12.14%
+  Avg Day 0 range% for Day 1 losers:  12.25%
+
+----------------------------------------------------------------------
+COMBINED FACTORS: Finding conditions that explain Day 1 winners
+----------------------------------------------------------------------
+
+  A) Day 0 close in Top 1/3 of range + gap buckets:
+    Gap Bucket   Count      Day1 Winners    Win Rate    
+    --------------------------------------------------
+    5-7%         950        340             35.8        %
+    7-10%        895        327             36.5        %
+    10-15%       624        216             34.6        %
+    15-20%       267        103             38.6        %
+    20%+         248        94              37.9        %
+
+  B) Volume multiple buckets (all events):
+    Vol Bucket   Count      Day1 Winners    Win Rate     Avg Day1 Ret
+    -----------------------------------------------------------------
+    2-3x         1,386      394             28.4        % -0.16%
+    3-4x         1,161      320             27.6        % 0.09%
+    4-5x         760        210             27.6        % 0.30%
+    5-7x         723        219             30.3        % 0.30%
+    7x+          672        186             27.7        % 0.72%
+
+  C) Best combo: Top 1/3 close + range < 5% of price:
+    Count: 219 | Winners: 81 | Win Rate: 37.0%
+    Avg Day 1 Return: 0.08%
+
+  D) Best combo: Top 1/3 close + range < 5% + volume > 3x:
+    Count: 115 | Winners: 41 | Win Rate: 35.7%
+    Avg Day 1 Return: 0.02%
+
+  E) EPS Beat vs Miss factor:
+    EPS Beat: 2,923 events | Day1 WR: 28.4% | Avg Ret: 0.10%
+    EPS Miss: 1,778 events | Day1 WR: 28.1% | Avg Ret: 0.26%
+
+  F) AM vs PM:
+    AM (same-day): 1,580 events | Day1 WR: 31.3% | Avg Ret: 0.01%
+    PM (next-day): 3,136 events | Day1 WR: 26.7% | Avg Ret: 0.25%

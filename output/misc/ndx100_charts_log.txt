@@ -1,0 +1,19 @@
+Loaded 3542 rows from ndx100_earnings_gappers.csv
+Vol > 1.5x: 228 qualifying cases
+Vol > 3.0x: 103 qualifying cases
+
+Fetching follow-through data...
+  ... 10/66 tickers done
+  ... 20/66 tickers done
+  ... 30/66 tickers done
+  ... 40/66 tickers done
+  ... 50/66 tickers done
+  ... 60/66 tickers done
+Got data for 228 cases
+Vol >1.5x: 228 cases
+Vol >3.0x: 103 cases
+Saved: C:\claudecode\EarningsGappersResearch\output\ndx100_earnings_gapup_support_levels.png
+Saved: C:\claudecode\EarningsGappersResearch\output\ndx100_earnings_gapup_pullback_strategy.png
+Saved: C:\claudecode\EarningsGappersResearch\output\ndx100_earnings_gapup_pullback_edge.png
+
+Done.

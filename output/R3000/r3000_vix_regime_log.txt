@@ -1,0 +1,36 @@
+
+--- 1D HOLD ---
+
+R3000 Long (1D HOLD, 5075 trades):
+  VIX   <18: 2867 trades, 1539 losses (53.7%), 1328 wins, mean ret: -0.18%
+  VIX 18-25: 1610 trades,  758 losses (47.1%),  852 wins, mean ret: +0.25%
+  VIX   >25:  598 trades,  288 losses (48.2%),  310 wins, mean ret: +0.21%
+
+R3000 Short (1D HOLD, 4800 trades):
+  VIX   <18: 2599 trades, 1301 losses (50.1%), 1298 wins, mean ret: +0.01%
+  VIX 18-25: 1588 trades,  809 losses (50.9%),  779 wins, mean ret: -0.05%
+  VIX   >25:  613 trades,  297 losses (48.5%),  316 wins, mean ret: +0.01%
+
+--- 5D HOLD ---
+
+R3000 Long (5D HOLD, 5070 trades):
+  VIX   <18: 2867 trades, 1685 losses (58.8%), 1182 wins, mean ret: -0.15%
+  VIX 18-25: 1605 trades,  841 losses (52.4%),  764 wins, mean ret: +0.72%
+  VIX   >25:  598 trades,  312 losses (52.2%),  286 wins, mean ret: +0.93%
+
+R3000 Short (5D HOLD, 4798 trades):
+  VIX   <18: 2599 trades, 1383 losses (53.2%), 1216 wins, mean ret: +0.12%
+  VIX 18-25: 1586 trades,  909 losses (57.3%),  677 wins, mean ret: -0.31%
+  VIX   >25:  613 trades,  386 losses (63.0%),  227 wins, mean ret: -0.86%
+
+--- 10D HOLD ---
+
+R3000 Long (10D HOLD, 5067 trades):
+  VIX   <18: 2864 trades, 1844 losses (64.4%), 1020 wins, mean ret: -0.01%
+  VIX 18-25: 1605 trades,  977 losses (60.9%),  628 wins, mean ret: +0.65%
+  VIX   >25:  598 trades,  333 losses (55.7%),  265 wins, mean ret: +1.44%
+
+R3000 Short (10D HOLD, 4794 trades):
+  VIX   <18: 2595 trades, 1518 losses (58.5%), 1077 wins, mean ret: +0.22%
+  VIX 18-25: 1586 trades,  973 losses (61.3%),  613 wins, mean ret: -0.04%
+  VIX   >25:  613 trades,  430 losses (70.1%),  183 wins, mean ret: -1.33%

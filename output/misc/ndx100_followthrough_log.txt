@@ -1,0 +1,136 @@
+Loaded 3542 rows from ndx100_earnings_gappers.csv
+Base filter (gap>3%, bullish close, vol>1.5x): 228 cases
++ Score improved from prior quarter:           117 cases
+
+Fetching day 2-6 data for 66 unique tickers...
+  ... 10/66 tickers done
+  ... 20/66 tickers done
+  ... 30/66 tickers done
+  ... 40/66 tickers done
+  ... 50/66 tickers done
+  ... 60/66 tickers done
+
+Got follow-through data for 228 cases
+
+======================================================================
+  BASE: Gap >3%, Bullish Close Day 1, Volume >1.5x
+  Sample: 228 earnings events across 66 tickers
+======================================================================
+
+--- DAY 2 & DAY 3 OPEN-TO-CLOSE RETURNS ---
+
+Day 2 Open-to-Close Return:
+  N = 228
+  Mean:   +0.62%
+  Median: +0.46%
+  Std:    3.10%
+  Win Rate (>0%): 134/228 (58.8%)
+  Min: -7.42%  Max: +16.43%
+
+Day 3 Open-to-Close Return:
+  N = 228
+  Mean:   -0.03%
+  Median: -0.13%
+  Std:    2.63%
+  Win Rate (>0%): 109/228 (47.8%)
+  Min: -9.33%  Max: +10.91%
+
+--- CLOSED BELOW EARNINGS DAY 1 CLOSE WITHIN N TRADING DAYS ---
+
+  Days After    Below   of Total    % Below
+--------------------------------------------
+           1      104        228      45.6%
+           2      136        228      59.6%
+           3      150        228      65.8%
+           4      160        228      70.2%
+           5      165        228      72.4%
+
+--- CLOSED BELOW EARNINGS DAY 1 LOW WITHIN N TRADING DAYS ---
+
+  Days After    Below   of Total    % Below
+--------------------------------------------
+           1       12        228       5.3%
+           2       27        228      11.8%
+           3       39        228      17.1%
+           4       47        228      20.6%
+           5       55        228      24.1%
+
+--- AVERAGE RETURN FROM DAY 1 CLOSE (close-to-close) ---
+
+   Day   Mean Ret   Median Ret   Win Rate      N
+------------------------------------------------
+     1d     +0.74%       +0.32%      54.4%    228
+     2d     +0.68%       +0.48%      55.3%    228
+     3d     +0.97%       +0.57%      55.3%    228
+     4d     +0.97%       +0.56%      55.3%    228
+     5d     +1.31%       +0.34%      55.3%    228
+
+======================================================================
+  FILTERED: Base + EQ Score Improved vs Prior Quarter
+  Sample: 117 earnings events across 53 tickers
+======================================================================
+
+--- DAY 2 & DAY 3 OPEN-TO-CLOSE RETURNS ---
+
+Day 2 Open-to-Close Return:
+  N = 117
+  Mean:   +1.04%
+  Median: +0.59%
+  Std:    3.53%
+  Win Rate (>0%): 71/117 (60.7%)
+  Min: -6.48%  Max: +16.43%
+
+Day 3 Open-to-Close Return:
+  N = 117
+  Mean:   -0.19%
+  Median: -0.25%
+  Std:    2.17%
+  Win Rate (>0%): 55/117 (47.0%)
+  Min: -7.57%  Max: +5.65%
+
+--- CLOSED BELOW EARNINGS DAY 1 CLOSE WITHIN N TRADING DAYS ---
+
+  Days After    Below   of Total    % Below
+--------------------------------------------
+           1       48        117      41.0%
+           2       65        117      55.6%
+           3       73        117      62.4%
+           4       76        117      65.0%
+           5       80        117      68.4%
+
+--- CLOSED BELOW EARNINGS DAY 1 LOW WITHIN N TRADING DAYS ---
+
+  Days After    Below   of Total    % Below
+--------------------------------------------
+           1        6        117       5.1%
+           2       12        117      10.3%
+           3       17        117      14.5%
+           4       25        117      21.4%
+           5       30        117      25.6%
+
+--- AVERAGE RETURN FROM DAY 1 CLOSE (close-to-close) ---
+
+   Day   Mean Ret   Median Ret   Win Rate      N
+------------------------------------------------
+     1d     +1.10%       +0.36%      59.0%    117
+     2d     +0.93%       +0.52%      57.3%    117
+     3d     +1.09%       +0.61%      55.6%    117
+     4d     +0.63%       +0.58%      54.7%    117
+     5d     +1.18%       +0.89%      53.0%    117
+
+
+======================================================================
+  SIDE-BY-SIDE COMPARISON
+======================================================================
+
+Day 2 O2C:  Base = +0.62% (59% WR, n=228)  |  Score Improved = +1.04% (61% WR, n=117)
+
+Day 3 O2C:  Base = -0.03% (48% WR, n=228)  |  Score Improved = -0.19% (47% WR, n=117)
+
+Closed below Day 1 Close within 5 days:
+              Base: 165/228 (72.4%)
+    Score Improved: 80/117 (68.4%)
+
+Closed below Day 1 Low within 5 days:
+              Base: 55/228 (24.1%)
+    Score Improved: 30/117 (25.6%)

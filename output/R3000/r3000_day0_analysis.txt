@@ -1,0 +1,180 @@
+Russell 3000 — Day 0 (Earnings Reaction Day) Analysis
+======================================================================
+Total events: 35,660
+AM earnings (same-day): 13,458 | PM earnings (next-day): 22,202
+Day 0 definition: same day for AM, next trading day for PM
+Long winner: Close > Open | Short winner: Close < Open
+
+######################################################################
+#  GAP THRESHOLD: +/-3.0%
+######################################################################
+
+----------------------------------------------------------------------
+  Q1: How many gapped +/-3.0%?
+----------------------------------------------------------------------
+  Gap UP  >= +3.0%: 18,324 events
+  Gap DOWN <= -3.0%: 15,794 events
+  Total:             34,118 events
+
+----------------------------------------------------------------------
+  Q2: Day 0 Winners (Long: C>O | Short: C<O)
+----------------------------------------------------------------------
+
+  LONGS (gap up >= +3.0%):
+    Total events:   18,324
+    Winners (C>O):  8,944
+    Losers (C<=O):  9,380
+    Win Rate:       48.8%
+    Avg Day0 Ret:   0.20%
+    Median Day0 Ret:-0.11%
+
+  SHORTS (gap down <= -3.0%):
+    Total events:   15,794
+    Winners (C<O):  7,864
+    Losers (C>=O):  7,930
+    Win Rate:       49.8%
+    Avg Day0 Ret:   0.12%
+    Median Day0 Ret:0.00%
+
+----------------------------------------------------------------------
+  Q3: Gap UP >= +3.0% on EPS MISS (actual < consensus)
+----------------------------------------------------------------------
+  Gap-ups with valid EPS data: 18,324
+  Gap-ups on EPS MISS:         6,877 (37.5% of gap-ups)
+  Day 0 Winners (C>O):         3,265
+  Win Rate:                    47.5%
+  Avg Day0 Return:             -0.01%
+  Median Day0 Return:          -0.30%
+
+  For comparison — Gap UP on EPS BEAT:
+    Count:    11,447
+    Win Rate: 49.6%
+    Avg Ret:  0.33%
+
+----------------------------------------------------------------------
+  Q4: Gap DOWN <= -3.0% on EPS BEAT (actual > consensus)
+----------------------------------------------------------------------
+  Gap-downs with valid EPS data: 15,794
+  Gap-downs on EPS BEAT:         4,653 (29.5% of gap-downs)
+  Day 0 Winners (C<O):           2,276
+  Win Rate:                      48.9%
+  Avg Day0 Return:               -0.14%
+  Median Day0 Return:            -0.08%
+
+  For comparison — Gap DOWN on EPS MISS:
+    Count:    11,141
+    Win Rate: 50.2%
+    Avg Ret:  0.24%
+
+----------------------------------------------------------------------
+  Q5: AM vs PM Comparison (Day 0 = same day for AM, next day for PM)
+----------------------------------------------------------------------
+
+  LONGS (gap up) >= 3.0%:
+    Metric                    AM (same day)        PM (next day)       
+    -----------------------------------------------------------------
+    Count                     6,917                11,407              
+    Winners                   3,338                5,606               
+    Win Rate                  48.3%                49.1%
+    Avg Day0 Return           -0.04%               0.35%
+    Median Day0 Return        -0.18%               -0.07%
+    Avg Volume Multiple       3.21x                3.77x
+    Avg |Gap| Size            7.3%                 8.3%
+
+  SHORTS (gap down) >= 3.0%:
+    Metric                    AM (same day)        PM (next day)       
+    -----------------------------------------------------------------
+    Count                     5,915                9,879               
+    Winners                   2,928                4,936               
+    Win Rate                  49.5%                50.0%
+    Avg Day0 Return           0.08%               0.15%
+    Median Day0 Return        0.00%               0.00%
+    Avg Volume Multiple       3.45x                3.63x
+    Avg |Gap| Size            7.5%                 8.5%
+
+######################################################################
+#  GAP THRESHOLD: +/-5.0%
+######################################################################
+
+----------------------------------------------------------------------
+  Q1: How many gapped +/-5.0%?
+----------------------------------------------------------------------
+  Gap UP  >= +5.0%: 11,624 events
+  Gap DOWN <= -5.0%: 10,078 events
+  Total:             21,702 events
+
+----------------------------------------------------------------------
+  Q2: Day 0 Winners (Long: C>O | Short: C<O)
+----------------------------------------------------------------------
+
+  LONGS (gap up >= +5.0%):
+    Total events:   11,624
+    Winners (C>O):  5,596
+    Losers (C<=O):  6,028
+    Win Rate:       48.1%
+    Avg Day0 Ret:   0.17%
+    Median Day0 Ret:-0.21%
+
+  SHORTS (gap down <= -5.0%):
+    Total events:   10,078
+    Winners (C<O):  4,964
+    Losers (C>=O):  5,114
+    Win Rate:       49.3%
+    Avg Day0 Ret:   -0.01%
+    Median Day0 Ret:-0.06%
+
+----------------------------------------------------------------------
+  Q3: Gap UP >= +5.0% on EPS MISS (actual < consensus)
+----------------------------------------------------------------------
+  Gap-ups with valid EPS data: 11,624
+  Gap-ups on EPS MISS:         4,451 (38.3% of gap-ups)
+  Day 0 Winners (C>O):         2,088
+  Win Rate:                    46.9%
+  Avg Day0 Return:             -0.09%
+  Median Day0 Return:          -0.42%
+
+  For comparison — Gap UP on EPS BEAT:
+    Count:    7,173
+    Win Rate: 48.9%
+    Avg Ret:  0.34%
+
+----------------------------------------------------------------------
+  Q4: Gap DOWN <= -5.0% on EPS BEAT (actual > consensus)
+----------------------------------------------------------------------
+  Gap-downs with valid EPS data: 10,078
+  Gap-downs on EPS BEAT:         2,703 (26.8% of gap-downs)
+  Day 0 Winners (C<O):           1,289
+  Win Rate:                      47.7%
+  Avg Day0 Return:               -0.38%
+  Median Day0 Return:            -0.35%
+
+  For comparison — Gap DOWN on EPS MISS:
+    Count:    7,375
+    Win Rate: 49.8%
+    Avg Ret:  0.12%
+
+----------------------------------------------------------------------
+  Q5: AM vs PM Comparison (Day 0 = same day for AM, next day for PM)
+----------------------------------------------------------------------
+
+  LONGS (gap up) >= 5.0%:
+    Metric                    AM (same day)        PM (next day)       
+    -----------------------------------------------------------------
+    Count                     4,116                7,508               
+    Winners                   1,934                3,662               
+    Win Rate                  47.0%                48.8%
+    Avg Day0 Return           -0.15%               0.35%
+    Median Day0 Return        -0.41%               -0.11%
+    Avg Volume Multiple       3.86x                4.53x
+    Avg |Gap| Size            9.6%                 10.6%
+
+  SHORTS (gap down) >= 5.0%:
+    Metric                    AM (same day)        PM (next day)       
+    -----------------------------------------------------------------
+    Count                     3,553                6,525               
+    Winners                   1,719                3,245               
+    Win Rate                  48.4%                49.7%
+    Avg Day0 Return           -0.13%               0.06%
+    Median Day0 Return        -0.20%               0.00%
+    Avg Volume Multiple       4.08x                4.23x
+    Avg |Gap| Size            9.8%                 10.8%

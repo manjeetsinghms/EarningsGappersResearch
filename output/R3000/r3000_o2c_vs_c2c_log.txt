@@ -1,0 +1,28 @@
+
+============================================================
+  R3000 Long -- 1-Day Hold After Pullback Entry (5074 trades)
+============================================================
+                    Open-to-Close    Close-to-Close
+  Mean Return:           +0.01%           +0.05%
+  Median Return:         -0.03%           +0.00%
+  Std Dev:                3.25%            3.53%
+  Win Rate:              48.6%            49.8%
+  Avg Win:               +2.30%           +2.49%
+  Avg Loss:              -2.14%           -2.37%
+  Profit Factor:          1.01             1.04
+  Sharpe (ann):           0.07             0.22
+  Cumulative:            +73.8%          +248.2%
+
+============================================================
+  R3000 Short -- 1-Day Hold After Pullback Entry (4799 trades)
+============================================================
+                    Open-to-Close    Close-to-Close
+  Mean Return:           -0.00%           -0.02%
+  Median Return:         +0.08%           +0.04%
+  Std Dev:                3.51%            3.82%
+  Win Rate:              50.8%            50.2%
+  Avg Win:               +2.36%           +2.58%
+  Avg Loss:              -2.45%           -2.64%
+  Profit Factor:          1.00             0.99
+  Sharpe (ann):          -0.01            -0.07
+  Cumulative:             -9.5%           -81.7%

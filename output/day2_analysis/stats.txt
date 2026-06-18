@@ -1,0 +1,53 @@
+Day 2 Close vs Day 1 High (after gap up >3%, vol >1.5x, bullish close)
+Overall (Mega + Large): 274 events
+
+Metric	Count	Rate
+Day 2 closed above Day 1 High	88/274	32.1%
+Day 2 closed at or below Day 1 High	186/274	67.9%
+Day 2 high breached Day 1 High (intraday)	151/274	55.1%
+By Market Cap
+Bucket	Events	D2 Close > D1 High	D2 High > D1 High
+Mega (>$200B)	104	37.5%	60.6%
+Large ($50-200B)	170	28.8%	51.8%
+By Gap Size
+Gap	Events	D2 Close > D1 High	D2 High > D1 High
+3-5%	106	34.9%	56.6%
+5-10%	93	33.3%	54.8%
+10-15%	48	25.0%	45.8%
+15%+	27	29.6%	66.7%
+Key takeaway: Day 1 High acts as resistance on close — only ~32% of the time does Day 2 close above it. However, ~55% of the time Day 2 breaches it intraday, meaning the high gets tested but stocks often fade back. Mega caps are slightly more likely to push through (37.5%) than Large caps (28.8%). Larger gaps (10-15%) show stronger resistance on close (only 25% break through).
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Here are the results across all 274 qualifying Day 2 cases:
+
+1) Day 1 Close Zone
+D1 Close Zone	Events	D2 Close > D1 High	Rate
+Top 33% of D1 range	181 (66%)	66	36.5%
+Middle 33%	79 (29%)	19	24.1%
+Bottom 33%	14 (5%)	3	21.4%
+When D2 does close above D1 High, 75% of the time D1 had closed in the top third of its range. This makes sense — strong close = continuation momentum.
+
+2) Volume Multiple on Day 1
+D2 Above D1 High (88)	D2 At/Below (186)
+Mean vol mult	3.16x	3.31x
+Median vol mult	2.71x	2.91x
+Volume Bucket	D2 > D1 High Rate
+1.5-2x	35.7% (15/42)
+2-3x	35.0% (36/103)
+3-5x	28.6% (28/98)
+5x+	29.0% (9/31)
+Volume doesn't help predict Day 2 follow-through. If anything, lower volume events slightly outperform — higher volume may indicate more exhaustion on D1.
+
+3) Day 1 Range vs Pre-Earnings ATR(14)
+D2 Above D1 High (88)	D2 At/Below (186)
+Mean D1 range/ATR	2.08x	2.34x
+Median D1 range/ATR	1.94x	2.12x
+D1 Range / ATR	D2 > D1 High Rate
+<1.5x ATR	35.6% (21/59)
+1.5-2.5x ATR	35.0% (42/120)
+2.5-4x ATR	30.3% (23/76)
+4x+ ATR	10.5% (2/19)
+Clear signal: tighter D1 ranges relative to ATR predict better Day 2 follow-through. When D1 range blows out to 4x+ ATR, Day 2 almost never closes above D1 High (only 10.5%).
+
+Cross-Tab Sweet Spot
+The best combination is Top 33% close + 1.5-2.5x ATR range: Day 2 closes above D1 High 41.8% of the time (33/79). The worst is Top 33% close + 4x+ ATR range: only 7.1% (1/14) — the wide bar exhausts the move even when close is strong.

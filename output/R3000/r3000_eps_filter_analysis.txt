@@ -1,0 +1,104 @@
+Loaded 35660 rows from r3000_earnings_gappers.csv
+Rows with valid EPS: 35660
+  EPS beats: 16785 (47.1%)
+  EPS misses: 18701 (52.4%)
+  EPS meets: 174 (0.5%)
+
+================================================================================
+  SECTION 1: DAY 1 BEHAVIOR — EPS BEAT vs ALL
+================================================================================
+
+  GAP UP > 3%:
+                                          ALL     EPS BEAT      NO BEAT
+  ----------------------------------------------------------------------
+  Events                                18234        11327         6907
+  Unique tickers                         2280         2028         1763
+  Mean gap %                            +8.0%        +7.8%        +8.2%
+  Bullish close (C>O) %                 48.8%        49.6%        47.5%
+  Mean volume multiple                   3.6x         3.7x         3.4x
+  Mean realized 1D move %              +8.28%       +8.34%       +8.19%
+
+  Qualified (bullish close + vol>1.5x):
+                                          ALL     EPS BEAT      NO BEAT
+  ----------------------------------------------------------------------
+  Qualifying events                      7949         5004         2945
+  % of gap-ups that qualify             43.6%        44.2%        42.6%
+
+  GAP DOWN < -3%:
+                                          ALL     EPS MISS      NO MISS
+  ----------------------------------------------------------------------
+  Events                                15699        10989         4710
+  Unique tickers                         2272         2114         1649
+  Mean gap %                            -8.1%        -8.4%        -7.4%
+  Bearish close (C<O) %                 49.8%        50.2%        48.9%
+  Mean realized 1D move %              -8.26%       -8.71%       -7.22%
+
+  Qualified (bearish close + vol>1.5x):
+                                          ALL     EPS MISS      NO MISS
+  ----------------------------------------------------------------------
+  Qualifying events                      7111         5036         2075
+  % of gap-downs that qualify           45.3%        45.8%        44.1%
+
+================================================================================
+  SECTION 2: PULLBACK-BUY TRADE STATS — EPS BEAT vs ALL
+================================================================================
+
+  --- LONG: Hold 1 Day ---
+    ALL               :  5080 trades | WR:  49.1% | Mean: +0.00% | Median: +0.00% | PF: 1.00 | Sharpe:  0.02 | Stopped: 15.6% | Cumul: +17.3%
+    EPS BEAT          :  3169 trades | WR:  49.1% | Mean: +0.00% | Median: -0.02% | PF: 1.00 | Sharpe:  0.02 | Stopped: 15.7% | Cumul: +14.2%
+    NO BEAT           :  1911 trades | WR:  49.0% | Mean: +0.00% | Median: +0.00% | PF: 1.00 | Sharpe:  0.01 | Stopped: 15.4% | Cumul: +3.1%
+    DELTA (Beat-All)  : WR +0.0pp | Mean +0.00pp
+
+  --- LONG: Hold 5 Days ---
+    ALL               :  5075 trades | WR:  44.0% | Mean: +0.25% | Median: -1.36% | PF: 1.11 | Sharpe:  0.61 | Stopped: 45.3% | Cumul: +1263.5%
+    EPS BEAT          :  3165 trades | WR:  43.7% | Mean: +0.24% | Median: -1.26% | PF: 1.12 | Sharpe:  0.62 | Stopped: 44.8% | Cumul: +771.0%
+    NO BEAT           :  1910 trades | WR:  44.4% | Mean: +0.26% | Median: -1.63% | PF: 1.11 | Sharpe:  0.60 | Stopped: 46.0% | Cumul: +492.5%
+    DELTA (Beat-All)  : WR -0.3pp | Mean -0.01pp
+
+  --- LONG: Hold 10 Days ---
+    ALL               :  5072 trades | WR:  37.7% | Mean: +0.36% | Median: -2.63% | PF: 1.14 | Sharpe:  0.71 | Stopped: 57.5% | Cumul: +1850.5%
+    EPS BEAT          :  3163 trades | WR:  38.3% | Mean: +0.52% | Median: -2.55% | PF: 1.20 | Sharpe:  0.99 | Stopped: 57.0% | Cumul: +1629.8%
+    NO BEAT           :  1909 trades | WR:  36.8% | Mean: +0.12% | Median: -2.78% | PF: 1.04 | Sharpe:  0.23 | Stopped: 58.1% | Cumul: +220.6%
+    DELTA (Beat-All)  : WR +0.5pp | Mean +0.15pp
+
+================================================================================
+  SECTION 3: BOUNCE-SHORT TRADE STATS — EPS MISS vs ALL
+================================================================================
+
+  --- SHORT: Hold 1 Day ---
+    ALL               :  4802 trades | WR:  49.8% | Mean: -0.01% | Median: +0.00% | PF: 0.99 | Sharpe: -0.05 | Stopped: 11.8% | Cumul: -58.9%
+    EPS MISS          :  3409 trades | WR:  49.6% | Mean: -0.07% | Median: +0.00% | PF: 0.95 | Sharpe: -0.29 | Stopped: 12.2% | Cumul: -231.2%
+    NO MISS           :  1393 trades | WR:  50.3% | Mean: +0.12% | Median: +0.03% | PF: 1.11 | Sharpe:  0.58 | Stopped: 11.0% | Cumul: +172.4%
+    DELTA (Miss-All)  : WR -0.2pp | Mean -0.06pp
+
+  --- SHORT: Hold 5 Days ---
+    ALL               :  4800 trades | WR:  44.2% | Mean: -0.15% | Median: -1.10% | PF: 0.94 | Sharpe: -0.37 | Stopped: 40.7% | Cumul: -716.5%
+    EPS MISS          :  3408 trades | WR:  44.4% | Mean: -0.17% | Median: -1.06% | PF: 0.93 | Sharpe: -0.42 | Stopped: 40.6% | Cumul: -586.9%
+    NO MISS           :  1392 trades | WR:  43.5% | Mean: -0.09% | Median: -1.31% | PF: 0.96 | Sharpe: -0.24 | Stopped: 40.9% | Cumul: -129.6%
+    DELTA (Miss-All)  : WR +0.3pp | Mean -0.02pp
+
+  --- SHORT: Hold 10 Days ---
+    ALL               :  4796 trades | WR:  39.1% | Mean: -0.06% | Median: -2.55% | PF: 0.98 | Sharpe: -0.13 | Stopped: 53.0% | Cumul: -302.4%
+    EPS MISS          :  3405 trades | WR:  39.1% | Mean: -0.06% | Median: -2.59% | PF: 0.98 | Sharpe: -0.12 | Stopped: 52.8% | Cumul: -213.3%
+    NO MISS           :  1391 trades | WR:  39.0% | Mean: -0.06% | Median: -2.45% | PF: 0.98 | Sharpe: -0.13 | Stopped: 53.4% | Cumul: -89.1%
+    DELTA (Miss-All)  : WR +0.0pp | Mean +0.00pp
+
+================================================================================
+  SECTION 4: EPS SURPRISE MAGNITUDE — DOES SIZE OF BEAT MATTER?
+================================================================================
+
+  LONG (1D Hold) — Bucketed by EPS Surprise %:
+  Surprise Bucket       Trades      WR   Mean Ret      PF      Cumul
+  -----------------------------------------------------------------
+  < -10%                  1472   48.0%     -0.09%   0.94    -131.0%
+  -10% to 0%               419   52.5%     +0.27%   1.28    +111.2%
+  0% to +10%               734   51.0%     +0.08%   1.09     +58.6%
+  +10% to +25%             796   50.5%     -0.02%   0.98     -12.4%
+  > +25%                  1658   47.8%     -0.00%   1.00      -3.7%
+
+================================================================================
+  SUMMARY
+================================================================================
+
+  This analysis uses SAVED trade data — no yfinance fetching required.
+  The EPS beat/miss filter is applied to the existing ATR stop trade results.

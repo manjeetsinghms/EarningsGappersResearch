@@ -1,0 +1,170 @@
+Loaded 3542 rows from ndx100_earnings_gappers.csv
+Qualifying cases: 228 across 66 tickers
+Fetching daily data (need 14-day ATR + 10-day hold)...
+  ... 10/66 tickers done
+  ... 20/66 tickers done
+  ... 30/66 tickers done
+  ... 40/66 tickers done
+  ... 50/66 tickers done
+  ... 60/66 tickers done
+
+Total trade records: 472
+
+======================================================================
+  PULLBACK-BUY WITH 1 ATR STOP  --  Vol >1.5x
+  Entry: close below Day 1 close, above Day 1 low
+  Stop: entry price - 1 ATR(14)
+======================================================================
+
+  --- Hold 1 Day (max) ---
+  Trades:        158
+  Win Rate:      55.1% (87W / 71L)
+  Stopped Out:   18 (11.4%)
+  Mean Return:   +0.46%
+  Median Return: +0.30%
+  Avg Win:       +2.38%
+  Avg Loss:      -1.89%
+  Max Win:       +11.44%
+  Max Loss:      -6.14%
+  Profit Factor: 1.54
+  Expectancy:    +0.459% per trade
+  Sharpe Ratio:  2.55 (annualized)
+  Cumulative:    +72.6% over 158 trades
+  Avg MFE:       +2.19% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1: 158 (100.0%) ########################################
+  Stopped trades avg return: -3.59%
+  Held-to-expiry avg return: +0.98% (WR: 62%)
+
+  --- Hold 5 Days (max) ---
+  Trades:        158
+  Win Rate:      50.6% (80W / 78L)
+  Stopped Out:   53 (33.5%)
+  Mean Return:   +0.87%
+  Median Return: +0.03%
+  Avg Win:       +4.68%
+  Avg Loss:      -3.04%
+  Max Win:       +16.78%
+  Max Loss:      -10.64%
+  Profit Factor: 1.58
+  Expectancy:    +0.866% per trade
+  Sharpe Ratio:  1.22 (annualized)
+  Cumulative:    +136.9% over 158 trades
+  Avg MFE:       +4.48% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1:  18 ( 11.4%) ####
+    Day  2:  15 (  9.5%) ###
+    Day  3:  11 (  7.0%) ##
+    Day  4:   6 (  3.8%) #
+    Day  5: 108 ( 68.4%) ###########################
+  Stopped trades avg return: -3.92%
+  Held-to-expiry avg return: +3.28% (WR: 76%)
+
+  --- Hold 10 Days (max) ---
+  Trades:        156
+  Win Rate:      41.0% (64W / 92L)
+  Stopped Out:   85 (54.5%)
+  Mean Return:   +0.52%
+  Median Return: -2.26%
+  Avg Win:       +6.57%
+  Avg Loss:      -3.69%
+  Max Win:       +21.79%
+  Max Loss:      -10.64%
+  Profit Factor: 1.24
+  Expectancy:    +0.521% per trade
+  Sharpe Ratio:  0.44 (annualized)
+  Cumulative:    +81.3% over 156 trades
+  Avg MFE:       +5.77% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1:  18 ( 11.5%) ####
+    Day  2:  15 (  9.6%) ###
+    Day  3:  11 (  7.1%) ##
+    Day  4:   6 (  3.8%) #
+    Day  5:   3 (  1.9%) 
+    Day  6:   5 (  3.2%) #
+    Day  7:   9 (  5.8%) ##
+    Day  8:  11 (  7.1%) ##
+    Day  9:   3 (  1.9%) 
+    Day 10:  75 ( 48.1%) ###################
+  Stopped trades avg return: -3.86%
+  Held-to-expiry avg return: +5.77% (WR: 90%)
+
+======================================================================
+  PULLBACK-BUY WITH 1 ATR STOP  --  Vol >3.0x
+  Entry: close below Day 1 close, above Day 1 low
+  Stop: entry price - 1 ATR(14)
+======================================================================
+
+  --- Hold 1 Day (max) ---
+  Trades:        71
+  Win Rate:      54.9% (39W / 32L)
+  Stopped Out:   9 (12.7%)
+  Mean Return:   +0.34%
+  Median Return: +0.70%
+  Avg Win:       +2.39%
+  Avg Loss:      -2.16%
+  Max Win:       +7.98%
+  Max Loss:      -6.14%
+  Profit Factor: 1.35
+  Expectancy:    +0.341% per trade
+  Sharpe Ratio:  1.84 (annualized)
+  Cumulative:    +24.2% over 71 trades
+  Avg MFE:       +2.27% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1:  71 (100.0%) ########################################
+  Stopped trades avg return: -4.05%
+  Held-to-expiry avg return: +0.98% (WR: 63%)
+
+  --- Hold 5 Days (max) ---
+  Trades:        71
+  Win Rate:      52.1% (37W / 34L)
+  Stopped Out:   28 (39.4%)
+  Mean Return:   +0.61%
+  Median Return: +0.41%
+  Avg Win:       +4.64%
+  Avg Loss:      -3.78%
+  Max Win:       +16.78%
+  Max Loss:      -10.64%
+  Profit Factor: 1.34
+  Expectancy:    +0.610% per trade
+  Sharpe Ratio:  0.81 (annualized)
+  Cumulative:    +43.3% over 71 trades
+  Avg MFE:       +4.49% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1:   9 ( 12.7%) #####
+    Day  2:   9 ( 12.7%) #####
+    Day  3:   7 (  9.9%) ###
+    Day  4:   2 (  2.8%) #
+    Day  5:  44 ( 62.0%) ########################
+  Stopped trades avg return: -4.40%
+  Held-to-expiry avg return: +3.87% (WR: 86%)
+
+  --- Hold 10 Days (max) ---
+  Trades:        70
+  Win Rate:      42.9% (30W / 40L)
+  Stopped Out:   36 (51.4%)
+  Mean Return:   +0.75%
+  Median Return: -2.35%
+  Avg Win:       +6.90%
+  Avg Loss:      -3.86%
+  Max Win:       +19.35%
+  Max Loss:      -10.64%
+  Profit Factor: 1.34
+  Expectancy:    +0.753% per trade
+  Sharpe Ratio:  0.60 (annualized)
+  Cumulative:    +52.7% over 70 trades
+  Avg MFE:       +5.91% (max intraday gain before exit)
+  Exit Day Distribution:
+    Day  1:   9 ( 12.9%) #####
+    Day  2:   9 ( 12.9%) #####
+    Day  3:   7 ( 10.0%) ####
+    Day  4:   2 (  2.9%) #
+    Day  5:   1 (  1.4%) 
+    Day  6:   2 (  2.9%) #
+    Day  7:   4 (  5.7%) ##
+    Day  8:   2 (  2.9%) #
+    Day 10:  34 ( 48.6%) ###################
+  Stopped trades avg return: -4.22%
+  Held-to-expiry avg return: +6.02% (WR: 88%)
+
+Trades saved to: output/ndx100_pullback_atr_stop_trades_v2.csv

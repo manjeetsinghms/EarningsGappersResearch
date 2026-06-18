@@ -1,0 +1,1640 @@
+[
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2016-01-31",
+    "fiscal_quarter": "Q1 FY2016",
+    "score": 60.1,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.671,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.5,
+      "z_rev_growth": 0.842,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.35,
+      "eps_yoy_pct": 0.0,
+      "revenue": 1401000000.0,
+      "rev_yoy_pct": 12.0,
+      "gross_margin_pct": 56.5,
+      "operating_margin_pct": 17.8,
+      "z_eps": 0.0,
+      "z_rev": 2.05
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2016-05-01",
+    "fiscal_quarter": "Q2 FY2016",
+    "score": 68.0,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 0.5,
+      "std_growth": 0.701,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.657,
+      "z_rev_growth": 0.745,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.35,
+      "eps_yoy_pct": 45.8,
+      "revenue": 1305000000.0,
+      "rev_yoy_pct": 13.4,
+      "gross_margin_pct": 57.5,
+      "operating_margin_pct": 18.8,
+      "z_eps": 0.94,
+      "z_rev": 1.47
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2016-07-31",
+    "fiscal_quarter": "Q3 FY2016",
+    "score": 96.0,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.981,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 1.0,
+      "z_rev_growth": 0.962,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.41,
+      "eps_yoy_pct": 720.0,
+      "revenue": 1428000000.0,
+      "rev_yoy_pct": 23.9,
+      "gross_margin_pct": 57.8,
+      "operating_margin_pct": 22.2,
+      "z_eps": 3.0,
+      "z_rev": 2.77
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2016-10-30",
+    "fiscal_quarter": "Q4 FY2016",
+    "score": 90.0,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 1.0,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 1.0,
+      "z_rev_growth": 1.0,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.83,
+      "eps_yoy_pct": 88.6,
+      "revenue": 2004000000.0,
+      "rev_yoy_pct": 53.6,
+      "gross_margin_pct": 59.0,
+      "operating_margin_pct": 31.9,
+      "z_eps": 3.0,
+      "z_rev": 3.0
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2017-01-29",
+    "fiscal_quarter": "Q1 FY2017",
+    "score": 87.8,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 0.978,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.985,
+      "z_rev_growth": 0.97,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.99,
+      "eps_yoy_pct": 182.9,
+      "revenue": 2173000000.0,
+      "rev_yoy_pct": 55.1,
+      "gross_margin_pct": 60.0,
+      "operating_margin_pct": 33.7,
+      "z_eps": 2.91,
+      "z_rev": 2.82
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2017-04-30",
+    "fiscal_quarter": "Q2 FY2017",
+    "score": 48.8,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.756,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.739,
+      "z_rev_growth": 0.773,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.79,
+      "eps_yoy_pct": 125.7,
+      "revenue": 1937000000.0,
+      "rev_yoy_pct": 48.4,
+      "gross_margin_pct": 59.4,
+      "operating_margin_pct": 28.6,
+      "z_eps": 1.43,
+      "z_rev": 1.64
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2017-07-30",
+    "fiscal_quarter": "Q3 FY2017",
+    "score": 53.4,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.808,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.771,
+      "z_rev_growth": 0.846,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.92,
+      "eps_yoy_pct": 124.4,
+      "revenue": 2230000000.0,
+      "rev_yoy_pct": 56.2,
+      "gross_margin_pct": 58.4,
+      "operating_margin_pct": 30.9,
+      "z_eps": 1.63,
+      "z_rev": 2.07
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2017-10-29",
+    "fiscal_quarter": "Q4 FY2017",
+    "score": 66.8,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.784,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 0.806,
+      "z_rev_growth": 0.763,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.33,
+      "eps_yoy_pct": 60.2,
+      "revenue": 2636000000.0,
+      "rev_yoy_pct": 31.5,
+      "gross_margin_pct": 59.5,
+      "operating_margin_pct": 34.0,
+      "z_eps": 1.83,
+      "z_rev": 1.58
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2018-01-28",
+    "fiscal_quarter": "Q1 FY2018",
+    "score": 77.3,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.817,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.874,
+      "z_rev_growth": 0.76,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.78,
+      "eps_yoy_pct": 79.8,
+      "revenue": 2911000000.0,
+      "rev_yoy_pct": 34.0,
+      "gross_margin_pct": 61.9,
+      "operating_margin_pct": 36.9,
+      "z_eps": 2.25,
+      "z_rev": 1.56
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2018-04-29",
+    "fiscal_quarter": "Q2 FY2018",
+    "score": 96.7,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.907,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.925,
+      "z_rev_growth": 0.888,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.98,
+      "eps_yoy_pct": 150.6,
+      "revenue": 3207000000.0,
+      "rev_yoy_pct": 65.6,
+      "gross_margin_pct": 64.5,
+      "operating_margin_pct": 40.4,
+      "z_eps": 2.55,
+      "z_rev": 2.33
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2018-07-29",
+    "fiscal_quarter": "Q3 FY2018",
+    "score": 48.9,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.761,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.764,
+      "z_rev_growth": 0.759,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 1.76,
+      "eps_yoy_pct": 91.3,
+      "revenue": 3123000000.0,
+      "rev_yoy_pct": 40.0,
+      "gross_margin_pct": 63.2,
+      "operating_margin_pct": 37.0,
+      "z_eps": 1.58,
+      "z_rev": 1.56
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2018-10-28",
+    "fiscal_quarter": "Q4 FY2018",
+    "score": 48.0,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.7,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.721,
+      "z_rev_growth": 0.679,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 1.97,
+      "eps_yoy_pct": 48.1,
+      "revenue": 3181000000.0,
+      "rev_yoy_pct": 20.7,
+      "gross_margin_pct": 60.4,
+      "operating_margin_pct": 33.3,
+      "z_eps": 1.33,
+      "z_rev": 1.07
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2019-01-27",
+    "fiscal_quarter": "Q1 FY2019",
+    "score": 25.4,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.444,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.209,
+      "z_rev_growth": 0.679,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.92,
+      "eps_yoy_pct": -48.3,
+      "revenue": null,
+      "rev_yoy_pct": 20.7,
+      "gross_margin_pct": 60.4,
+      "operating_margin_pct": 33.3,
+      "z_eps": -1.75,
+      "z_rev": 1.07
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2019-04-28",
+    "fiscal_quarter": "Q2 FY2019",
+    "score": 2.5,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.164,
+      "surprise_trend": 0.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.055,
+      "z_rev_growth": 0.272,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.0
+    },
+    "raw_values": {
+      "eps": 0.64,
+      "eps_yoy_pct": -67.7,
+      "revenue": 2220000000.0,
+      "rev_yoy_pct": -23.7,
+      "gross_margin_pct": 58.4,
+      "operating_margin_pct": 16.1,
+      "z_eps": -2.67,
+      "z_rev": -1.37
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2019-07-28",
+    "fiscal_quarter": "Q3 FY2019",
+    "score": 15.2,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.26,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.23,
+      "z_rev_growth": 0.29,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.9,
+      "eps_yoy_pct": -48.9,
+      "revenue": 2579000000.0,
+      "rev_yoy_pct": -19.6,
+      "gross_margin_pct": 59.8,
+      "operating_margin_pct": 22.1,
+      "z_eps": -1.62,
+      "z_rev": -1.26
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2019-10-27",
+    "fiscal_quarter": "Q4 FY2019",
+    "score": 75.9,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 1.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.396,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.338,
+      "z_rev_growth": 0.455,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.45,
+      "eps_yoy_pct": -26.4,
+      "revenue": 3014000000.0,
+      "rev_yoy_pct": -3.5,
+      "gross_margin_pct": 63.6,
+      "operating_margin_pct": 30.8,
+      "z_eps": -0.97,
+      "z_rev": -0.27
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2020-01-26",
+    "fiscal_quarter": "Q1 FY2020",
+    "score": 84.3,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 1.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.577,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.691,
+      "z_rev_growth": 0.464,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 1.53,
+      "eps_yoy_pct": 66.3,
+      "revenue": 3105000000.0,
+      "rev_yoy_pct": -2.4,
+      "gross_margin_pct": 64.9,
+      "operating_margin_pct": 31.9,
+      "z_eps": 1.14,
+      "z_rev": -0.22
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2020-04-26",
+    "fiscal_quarter": "Q2 FY2020",
+    "score": 82.0,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.841,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.768,
+      "z_rev_growth": 0.914,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 1.47,
+      "eps_yoy_pct": 129.7,
+      "revenue": 3080000000.0,
+      "rev_yoy_pct": 38.7,
+      "gross_margin_pct": 65.1,
+      "operating_margin_pct": 31.7,
+      "z_eps": 1.61,
+      "z_rev": 2.48
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2020-07-26",
+    "fiscal_quarter": "Q3 FY2020",
+    "score": 40.1,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.633,
+      "surprise_trend": 0.375
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.266,
+      "z_rev_growth": 1.0,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.25,
+      "eps_yoy_pct": -72.2,
+      "revenue": 3866000000.0,
+      "rev_yoy_pct": 49.9,
+      "gross_margin_pct": 58.8,
+      "operating_margin_pct": 16.8,
+      "z_eps": -1.41,
+      "z_rev": 3.0
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2020-10-25",
+    "fiscal_quarter": "Q4 FY2020",
+    "score": 47.3,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 0.0,
+      "std_growth": 0.613,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.226,
+      "z_rev_growth": 1.0,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.53,
+      "eps_yoy_pct": -63.4,
+      "revenue": 4726000000.0,
+      "rev_yoy_pct": 56.8,
+      "gross_margin_pct": 62.6,
+      "operating_margin_pct": 29.6,
+      "z_eps": -1.64,
+      "z_rev": 3.0
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2021-01-31",
+    "fiscal_quarter": "Q1 FY2021",
+    "score": 57.4,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 0.455,
+      "surprise_trend": 0.375
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.0,
+      "z_rev_growth": 0.91,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": -0.52,
+      "eps_yoy_pct": -134.0,
+      "revenue": 5003000000.0,
+      "rev_yoy_pct": 61.1,
+      "gross_margin_pct": 63.1,
+      "operating_margin_pct": 30.1,
+      "z_eps": -3.0,
+      "z_rev": 2.46
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2021-05-02",
+    "fiscal_quarter": "Q2 FY2021",
+    "score": 65.7,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 0.633,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.334,
+      "z_rev_growth": 0.932,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.76,
+      "eps_yoy_pct": -48.3,
+      "revenue": 5661000000.0,
+      "rev_yoy_pct": 83.8,
+      "gross_margin_pct": 64.1,
+      "operating_margin_pct": 34.6,
+      "z_eps": -1.0,
+      "z_rev": 2.59
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2021-08-01",
+    "fiscal_quarter": "Q3 FY2021",
+    "score": 86.7,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 0.777,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.662,
+      "z_rev_growth": 0.892,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.94,
+      "eps_yoy_pct": 276.0,
+      "revenue": 6507000000.0,
+      "rev_yoy_pct": 68.3,
+      "gross_margin_pct": 64.8,
+      "operating_margin_pct": 37.6,
+      "z_eps": 0.97,
+      "z_rev": 2.35
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2021-10-31",
+    "fiscal_quarter": "Q4 FY2021",
+    "score": 71.8,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.702,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.603,
+      "z_rev_growth": 0.801,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.97,
+      "eps_yoy_pct": 83.0,
+      "revenue": 7103000000.0,
+      "rev_yoy_pct": 50.3,
+      "gross_margin_pct": 65.2,
+      "operating_margin_pct": 37.6,
+      "z_eps": 0.62,
+      "z_rev": 1.81
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2022-01-30",
+    "fiscal_quarter": "Q1 FY2022",
+    "score": 74.1,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.859,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.924,
+      "z_rev_growth": 0.794,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 1.18,
+      "eps_yoy_pct": 326.9,
+      "revenue": 7643000000.0,
+      "rev_yoy_pct": 52.8,
+      "gross_margin_pct": 65.4,
+      "operating_margin_pct": 38.9,
+      "z_eps": 2.55,
+      "z_rev": 1.77
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2022-05-01",
+    "fiscal_quarter": "Q2 FY2022",
+    "score": 38.1,
+    "grade": "D",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.622,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 0,
+      "z_eps_growth": 0.468,
+      "z_rev_growth": 0.776,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.64,
+      "eps_yoy_pct": -15.8,
+      "revenue": 8288000000.0,
+      "rev_yoy_pct": 46.4,
+      "gross_margin_pct": 65.5,
+      "operating_margin_pct": 22.5,
+      "z_eps": -0.19,
+      "z_rev": 1.66
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2022-07-31",
+    "fiscal_quarter": "Q3 FY2022",
+    "score": 24.8,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.405,
+      "surprise_trend": 0.25
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.288,
+      "z_rev_growth": 0.521,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.26,
+      "eps_yoy_pct": -72.3,
+      "revenue": 6704000000.0,
+      "rev_yoy_pct": 3.0,
+      "gross_margin_pct": 43.5,
+      "operating_margin_pct": 7.4,
+      "z_eps": -1.27,
+      "z_rev": 0.13
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2022-10-30",
+    "fiscal_quarter": "Q4 FY2022",
+    "score": 10.3,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.313,
+      "surprise_trend": 0.375
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.281,
+      "z_rev_growth": 0.344,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.0
+    },
+    "raw_values": {
+      "eps": 0.27,
+      "eps_yoy_pct": -72.2,
+      "revenue": 5931000000.0,
+      "rev_yoy_pct": -16.5,
+      "gross_margin_pct": 53.6,
+      "operating_margin_pct": 10.1,
+      "z_eps": -1.31,
+      "z_rev": -0.94
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2023-01-29",
+    "fiscal_quarter": "Q1 FY2023",
+    "score": 21.9,
+    "grade": "F",
+    "group_scores": {
+      "rolling_avg_beat": 0.0,
+      "yoy_growth_dir": 0.0,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.127,
+      "surprise_trend": 0.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 0,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.0,
+      "z_rev_growth": 0.253,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 0.0
+    },
+    "raw_values": {
+      "eps": -1.0,
+      "eps_yoy_pct": -184.7,
+      "revenue": 6051000000.0,
+      "rev_yoy_pct": -20.8,
+      "gross_margin_pct": 63.3,
+      "operating_margin_pct": 20.8,
+      "z_eps": -3.0,
+      "z_rev": -1.48
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2023-04-30",
+    "fiscal_quarter": "Q2 FY2023",
+    "score": 60.1,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.42,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 0,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.544,
+      "z_rev_growth": 0.297,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.82,
+      "eps_yoy_pct": 28.1,
+      "revenue": 7192000000.0,
+      "rev_yoy_pct": -13.2,
+      "gross_margin_pct": 64.6,
+      "operating_margin_pct": 29.8,
+      "z_eps": 0.26,
+      "z_rev": -1.22
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2023-07-30",
+    "fiscal_quarter": "Q3 FY2023",
+    "score": 69.4,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 0.749,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.498,
+      "z_rev_growth": 1.0,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.25,
+      "eps_yoy_pct": -3.8,
+      "revenue": 13507000000.0,
+      "rev_yoy_pct": 101.5,
+      "gross_margin_pct": 70.1,
+      "operating_margin_pct": 50.3,
+      "z_eps": -0.01,
+      "z_rev": 3.0
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2023-10-29",
+    "fiscal_quarter": "Q4 FY2023",
+    "score": 77.1,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 0.762,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.525,
+      "z_rev_growth": 1.0,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 0.37,
+      "eps_yoy_pct": 37.0,
+      "revenue": 18120000000.0,
+      "rev_yoy_pct": 205.5,
+      "gross_margin_pct": 74.0,
+      "operating_margin_pct": 57.5,
+      "z_eps": 0.15,
+      "z_rev": 3.0
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2024-01-28",
+    "fiscal_quarter": "Q1 FY2024",
+    "score": 82.7,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 0.5,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.848,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 0,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.696,
+      "z_rev_growth": 1.0,
+      "eps_surprise_trend": 0.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": -0.25,
+      "eps_yoy_pct": 75.0,
+      "revenue": 22103000000.0,
+      "rev_yoy_pct": 265.3,
+      "gross_margin_pct": 76.0,
+      "operating_margin_pct": 61.6,
+      "z_eps": 1.18,
+      "z_rev": 3.0
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2024-04-28",
+    "fiscal_quarter": "Q2 FY2024",
+    "score": 64.5,
+    "grade": "B",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 0.5,
+      "growth_accel": 0.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.718,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 0,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.435,
+      "z_rev_growth": 1.0,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 0.6,
+      "eps_yoy_pct": -26.8,
+      "revenue": 26044000000.0,
+      "rev_yoy_pct": 262.1,
+      "gross_margin_pct": 78.4,
+      "operating_margin_pct": 64.9,
+      "z_eps": -0.39,
+      "z_rev": 3.0
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2024-07-28",
+    "fiscal_quarter": "Q3 FY2024",
+    "score": 52.3,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.734,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.624,
+      "z_rev_growth": 0.843,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.67,
+      "eps_yoy_pct": 168.0,
+      "revenue": 30040000000.0,
+      "rev_yoy_pct": 122.4,
+      "gross_margin_pct": 75.1,
+      "operating_margin_pct": 62.1,
+      "z_eps": 0.75,
+      "z_rev": 2.06
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2024-10-27",
+    "fiscal_quarter": "Q4 FY2024",
+    "score": 50.0,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.708,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.616,
+      "z_rev_growth": 0.799,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.78,
+      "eps_yoy_pct": 110.8,
+      "revenue": 35082000000.0,
+      "rev_yoy_pct": 93.6,
+      "gross_margin_pct": 74.6,
+      "operating_margin_pct": 62.3,
+      "z_eps": 0.69,
+      "z_rev": 1.8
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2025-01-26",
+    "fiscal_quarter": "Q1 FY2025",
+    "score": 49.3,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.789,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.805,
+      "z_rev_growth": 0.773,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.89,
+      "eps_yoy_pct": 456.0,
+      "revenue": 39331000000.0,
+      "rev_yoy_pct": 77.9,
+      "gross_margin_pct": 73.0,
+      "operating_margin_pct": 61.1,
+      "z_eps": 1.83,
+      "z_rev": 1.64
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2025-04-27",
+    "fiscal_quarter": "Q2 FY2025",
+    "score": 47.6,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.673,
+      "surprise_trend": 0.5
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.57,
+      "z_rev_growth": 0.776,
+      "eps_surprise_trend": 0.5,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 0.76,
+      "eps_yoy_pct": 26.7,
+      "revenue": 44062000000.0,
+      "rev_yoy_pct": 69.2,
+      "gross_margin_pct": 60.5,
+      "operating_margin_pct": 49.1,
+      "z_eps": 0.42,
+      "z_rev": 1.66
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2025-07-27",
+    "fiscal_quarter": "Q3 FY2025",
+    "score": 50.2,
+    "grade": "C",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.0,
+      "margin_trends": 0.0,
+      "std_growth": 0.723,
+      "surprise_trend": 0.625
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 0,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 0,
+      "om_increasing": 0,
+      "z_eps_growth": 0.683,
+      "z_rev_growth": 0.763,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.5
+    },
+    "raw_values": {
+      "eps": 1.08,
+      "eps_yoy_pct": 61.2,
+      "revenue": 46743000000.0,
+      "rev_yoy_pct": 55.6,
+      "gross_margin_pct": 72.4,
+      "operating_margin_pct": 60.8,
+      "z_eps": 1.1,
+      "z_rev": 1.58
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2025-10-26",
+    "fiscal_quarter": "Q4 FY2025",
+    "score": 83.0,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 0.5,
+      "margin_trends": 1.0,
+      "std_growth": 0.783,
+      "surprise_trend": 0.75
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 0,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.714,
+      "z_rev_growth": 0.852,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 0.75
+    },
+    "raw_values": {
+      "eps": 1.3,
+      "eps_yoy_pct": 66.7,
+      "revenue": 57006000000.0,
+      "rev_yoy_pct": 62.5,
+      "gross_margin_pct": 73.4,
+      "operating_margin_pct": 63.2,
+      "z_eps": 1.28,
+      "z_rev": 2.11
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2026-01-25",
+    "fiscal_quarter": "Q1 FY2026",
+    "score": 96.1,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 1.0,
+      "std_growth": 0.866,
+      "surprise_trend": 0.875
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 1,
+      "om_increasing": 1,
+      "z_eps_growth": 0.818,
+      "z_rev_growth": 0.914,
+      "eps_surprise_trend": 0.75,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 1.76,
+      "eps_yoy_pct": 97.8,
+      "revenue": 68127000000.0,
+      "rev_yoy_pct": 73.2,
+      "gross_margin_pct": 75.0,
+      "operating_margin_pct": 65.0,
+      "z_eps": 1.91,
+      "z_rev": 2.48
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "earnings_date": "2026-04-26",
+    "fiscal_quarter": "Q2 FY2026",
+    "score": 89.6,
+    "grade": "A",
+    "group_scores": {
+      "rolling_avg_beat": 1.0,
+      "yoy_growth_dir": 1.0,
+      "growth_accel": 1.0,
+      "margin_trends": 0.5,
+      "std_growth": 0.973,
+      "surprise_trend": 1.0
+    },
+    "components": {
+      "eps_vs_8q_avg": 1,
+      "rev_vs_8q_avg": 1,
+      "eps_yoy_positive": 1,
+      "rev_yoy_positive": 1,
+      "eps_yoy_accelerating": 1,
+      "rev_yoy_accelerating": 1,
+      "gm_positive_increasing": 0,
+      "om_increasing": 1,
+      "z_eps_growth": 1.0,
+      "z_rev_growth": 0.947,
+      "eps_surprise_trend": 1.0,
+      "rev_surprise_trend": 1.0
+    },
+    "raw_values": {
+      "eps": 2.39,
+      "eps_yoy_pct": 214.5,
+      "revenue": 81615000000.0,
+      "rev_yoy_pct": 85.2,
+      "gross_margin_pct": 74.9,
+      "operating_margin_pct": 65.6,
+      "z_eps": 3.0,
+      "z_rev": 2.68
+    }
+  }
+]
